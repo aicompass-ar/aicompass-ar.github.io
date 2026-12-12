@@ -1,0 +1,897 @@
+{
+ "schema": 1,
+ "site": "https://aicompass-ar.github.io/",
+ "updated": "2026-12-12",
+ "sections": [
+  {
+   "id": "images",
+   "title": "صور",
+   "subtitle": "توليد وتعديل الصور بالذكاء الاصطناعي",
+   "tools": [
+    {
+     "id": "leonardoai",
+     "name": "Leonardo AI",
+     "desc": "صور بجودة عالية وأنماط كتير، مناسب للتصميم والشخصيات.",
+     "url": "https://leonardo.ai",
+     "badge": "150 رصيد يوميا",
+     "kind": "c"
+    },
+    {
+     "id": "ideogram",
+     "name": "Ideogram",
+     "desc": "ممتاز لو عايز كتابة واضحة جوه الصورة زي اللوجوهات والبوسترات.",
+     "url": "https://ideogram.ai",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "playground",
+     "name": "Playground",
+     "desc": "اعمل صور جديدة وعدّل صورك وجرب أساليب مختلفة.",
+     "url": "https://playground.com",
+     "badge": "5 صور كل 3 ساعات",
+     "kind": "y"
+    },
+    {
+     "id": "metaai",
+     "name": "Meta AI",
+     "desc": "مساعد من ميتا بيرد على أسئلتك ويعمل صور، وموجود كمان جوه واتساب.",
+     "url": "https://www.meta.ai",
+     "badge": "مجاني، وبعض الميزات بحد يومي",
+     "kind": "y"
+    },
+    {
+     "id": "adobefirefly",
+     "name": "Adobe Firefly",
+     "desc": "صور وفيديو وتصميم من أدوبي.",
+     "url": "https://firefly.adobe.com",
+     "badge": "توليد مجاني كل يوم",
+     "kind": "y"
+    },
+    {
+     "id": "krea",
+     "name": "Krea",
+     "desc": "صور وفيديو بالذكاء الاصطناعي وتحسين الصور.",
+     "url": "https://www.krea.ai",
+     "badge": "100 وحدة في اليوم",
+     "kind": "c"
+    },
+    {
+     "id": "upscayl",
+     "name": "Upscayl",
+     "desc": "كبّر الصور ووضّحها. تطبيق للكمبيوتر.",
+     "url": "https://upscayl.org",
+     "badge": "مجاني ومفتوح المصدر",
+     "kind": "g"
+    },
+    {
+     "id": "photoroom",
+     "name": "Photoroom",
+     "desc": "شيل الخلفية وجهّز صور منتجاتك بشكل احترافي.",
+     "url": "https://www.photoroom.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "fotor",
+     "name": "Fotor",
+     "desc": "تعديل صور وتصميم بأدوات ذكاء اصطناعي.",
+     "url": "https://www.fotor.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "stablediffusion",
+     "name": "Stable Diffusion",
+     "desc": "نموذج صور مفتوح المصدر، بيشتغل على جهازك لو معاك كارت شاشة قوي.",
+     "url": "https://stability.ai",
+     "badge": "مجاني ومفتوح المصدر",
+     "kind": "g"
+    },
+    {
+     "id": "recraft",
+     "name": "Recraft",
+     "desc": "صور وشعارات وملفات vector بشكل احترافي.",
+     "url": "https://www.recraft.ai",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "title": "فيديو",
+   "subtitle": "اعمل فيديو من وصف أو من صورة",
+   "tools": [
+    {
+     "id": "pika",
+     "name": "Pika",
+     "desc": "مقاطع قصيرة وتأثيرات ممتعة على الفيديو.",
+     "url": "https://pika.art",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "capcut",
+     "name": "CapCut",
+     "desc": "محرر فيديو للموبايل فيه أدوات ذكاء اصطناعي كتير.",
+     "url": "https://www.capcut.com",
+     "badge": "النسخة الأساسية مجانية",
+     "kind": "g"
+    },
+    {
+     "id": "runway",
+     "name": "Runway",
+     "desc": "من أشهر أدوات الفيديو بالذكاء الاصطناعي.",
+     "url": "https://runway.com",
+     "badge": "125 رصيد مرة واحدة",
+     "kind": "c"
+    },
+    {
+     "id": "heygen",
+     "name": "HeyGen",
+     "desc": "فيديو بمقدّم افتراضي بينطق نصك.",
+     "url": "https://www.heygen.com",
+     "badge": "3 فيديوهات في الشهر بعلامة مائية",
+     "kind": "c"
+    },
+    {
+     "id": "synthesia",
+     "name": "Synthesia",
+     "desc": "فيديوهات بمذيع افتراضي من نص مكتوب.",
+     "url": "https://www.synthesia.io",
+     "badge": "500 رصيد في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "kling",
+     "name": "Kling AI",
+     "desc": "فيديو واقعي من وصف أو صورة. الحساب المجاني بياخد رصيد شهري متغير.",
+     "url": "https://app.klingai.com",
+     "badge": "رصيد مجاني كل شهر",
+     "kind": "c"
+    },
+    {
+     "id": "hailuo",
+     "name": "Hailuo AI",
+     "desc": "فيديو عالي الجودة من MiniMax. الرصيد المجاني مرة واحدة وبيخلص بعد 3 أيام.",
+     "url": "https://hailuoai.video",
+     "badge": "150 رصيد مرة واحدة",
+     "kind": "c"
+    },
+    {
+     "id": "flow",
+     "name": "Flow",
+     "desc": "صناعة فيديو سينمائي من جوجل بموديلات Veo. محتاج حساب جوجل وسن 18 سنة فأكتر.",
+     "url": "https://labs.google/flow",
+     "badge": "50 رصيد في اليوم",
+     "kind": "c"
+    }
+   ]
+  },
+  {
+   "id": "ytsum",
+   "title": "تلخيص فيديو",
+   "subtitle": "لخّص فيديو يوتيوب من غير ما تشوفه كله",
+   "tools": [
+    {
+     "id": "glasp",
+     "name": "Glasp",
+     "desc": "إضافة للمتصفح بتلخص فيديوهات يوتيوب والمقالات وتطلعلك النقاط المهمة.",
+     "url": "https://glasp.co/youtube-summary",
+     "badge": "مجاني بحساب مجاني",
+     "kind": "y"
+    },
+    {
+     "id": "tactiq",
+     "name": "Tactiq",
+     "desc": "نص مكتوب وملخص للفيديو والاجتماعات.",
+     "url": "https://tactiq.io",
+     "badge": "5 رصيد ذكاء في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "notegpt",
+     "name": "NoteGPT",
+     "desc": "تلخيص فيديوهات يوتيوب وخرائط ذهنية.",
+     "url": "https://notegpt.io",
+     "badge": "15 رصيد في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "summarizetech",
+     "name": "summarize.tech",
+     "desc": "الصق رابط فيديو طويل واطلع بملخص.",
+     "url": "https://www.summarize.tech",
+     "badge": "كام فيديو في اليوم",
+     "kind": "y"
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "كتابة",
+   "subtitle": "شات وكتابة مقالات وتلخيص وإعادة صياغة",
+   "tools": [
+    {
+     "id": "chatgpt",
+     "name": "ChatGPT",
+     "desc": "اسأل واكتب وترجم ولخّص، من OpenAI.",
+     "url": "https://chatgpt.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "claude",
+     "name": "Claude",
+     "desc": "كتابة وتحليل نصوص طويلة بأسلوب طبيعي.",
+     "url": "https://claude.ai",
+     "badge": "استخدام محدود كل 5 ساعات",
+     "kind": "y"
+    },
+    {
+     "id": "gemini",
+     "name": "Gemini",
+     "desc": "مساعد جوجل، بيشتغل بحساب جوجل العادي.",
+     "url": "https://gemini.google.com",
+     "badge": "مجاني بحساب جوجل",
+     "kind": "y"
+    },
+    {
+     "id": "rytr",
+     "name": "Rytr",
+     "desc": "يكتب مقالات وإعلانات ومنشورات بسرعة.",
+     "url": "https://rytr.me",
+     "badge": "10 آلاف حرف في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "grammarly",
+     "name": "Grammarly",
+     "desc": "تدقيق وتحسين الكتابة (بالإنجليزي)، وفيه مساعد كتابة.",
+     "url": "https://www.grammarly.com",
+     "badge": "100 طلب ذكاء في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "quillbot",
+     "name": "QuillBot",
+     "desc": "إعادة صياغة وتدقيق وتلخيص النصوص.",
+     "url": "https://quillbot.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "microsoftcopilot",
+     "name": "Microsoft Copilot",
+     "desc": "مساعد مايكروسوفت للأسئلة والكتابة والصور.",
+     "url": "https://copilot.microsoft.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "deepseek",
+     "name": "DeepSeek",
+     "desc": "شات ذكي على الموقع والتطبيق.",
+     "url": "https://chat.deepseek.com",
+     "badge": "مجاني",
+     "kind": "g"
+    },
+    {
+     "id": "mistrallechat",
+     "name": "Mistral Le Chat",
+     "desc": "شات من ميسترال الفرنسية، بيكتب ويبحث على النت.",
+     "url": "https://chat.mistral.ai",
+     "badge": "رسائل محدودة في المجاني",
+     "kind": "y"
+    },
+    {
+     "id": "poe",
+     "name": "Poe",
+     "desc": "مكان واحد تجرب فيه موديلات شات كتير.",
+     "url": "https://poe.com",
+     "badge": "نقاط يومية مجانية",
+     "kind": "y"
+    },
+    {
+     "id": "grok",
+     "name": "Grok",
+     "desc": "مساعد شات من xAI بيجاوب ويكتب ويحلل.",
+     "url": "https://grok.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "wordtune",
+     "name": "Wordtune",
+     "desc": "يعيد صياغة جملك بشكل أوضح وأقوى.",
+     "url": "https://www.wordtune.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "kimi",
+     "name": "Kimi",
+     "desc": "محادثة قوية من Moonshot، ممتازة مع الملفات والنصوص الطويلة.",
+     "url": "https://www.kimi.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "qwen",
+     "name": "Qwen",
+     "desc": "محادثة مجانية من علي بابا، بتكتب نصوص وكود وتولّد صور.",
+     "url": "https://chat.qwen.ai",
+     "badge": "مجاني",
+     "kind": "g"
+    },
+    {
+     "id": "zai",
+     "name": "Z.ai",
+     "desc": "محادثة مجانية بموديلات GLM، وتشتغل حتى من غير حساب.",
+     "url": "https://z.ai",
+     "badge": "مجاني",
+     "kind": "g"
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "title": "صوت",
+   "subtitle": "تحويل نص لصوت وصوت لنص وموسيقى",
+   "tools": [
+    {
+     "id": "elevenlabs",
+     "name": "ElevenLabs",
+     "desc": "أصوات واقعية وتعليق صوتي ومؤثرات.",
+     "url": "https://elevenlabs.io",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "suno",
+     "name": "Suno",
+     "desc": "اعمل أغنية كاملة من كلمات أو وصف.",
+     "url": "https://suno.com",
+     "badge": "مجاني بدون استخدام تجاري",
+     "kind": "y"
+    },
+    {
+     "id": "ttsmaker",
+     "name": "TTSMaker",
+     "desc": "نص لصوت وبيدعم العربي، حتى للاستخدام التجاري.",
+     "url": "https://ttsmaker.com",
+     "badge": "20 ألف حرف في الأسبوع",
+     "kind": "c"
+    },
+    {
+     "id": "otterai",
+     "name": "Otter.ai",
+     "desc": "يسجل الاجتماعات ويكتبها ويلخصها.",
+     "url": "https://otter.ai",
+     "badge": "300 دقيقة في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "adobepodcast",
+     "name": "Adobe Podcast",
+     "desc": "نضّف الصوت وشيل الدوشة من التسجيل.",
+     "url": "https://podcast.adobe.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "naturalreader",
+     "name": "NaturalReader",
+     "desc": "اسمع أي نص أو ملف بصوت طبيعي.",
+     "url": "https://www.naturalreaders.com",
+     "badge": "الأساسيات مجانية",
+     "kind": "y"
+    },
+    {
+     "id": "udio",
+     "name": "Udio",
+     "desc": "اعمل أغاني كاملة من وصف مكتوب.",
+     "url": "https://www.udio.com",
+     "badge": "10 رصيد يوميًا و100 في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "aiva",
+     "name": "AIVA",
+     "desc": "بيألف موسيقى في أكتر من 250 ستايل.",
+     "url": "https://www.aiva.ai",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "title": "تصميم",
+   "subtitle": "بوستات وتعديل صور",
+   "tools": [
+    {
+     "id": "clipdrop",
+     "name": "Clipdrop",
+     "desc": "شيل خلفية الصورة وكبّرها ونضفها بضغطة.",
+     "url": "https://clipdrop.co",
+     "badge": "20 مرة في اليوم لكل أداة",
+     "kind": "c"
+    },
+    {
+     "id": "adobeexpress",
+     "name": "Adobe Express",
+     "desc": "بوستات وفيديوهات قصيرة من قوالب جاهزة.",
+     "url": "https://www.adobe.com/express",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "canva",
+     "name": "Canva",
+     "desc": "تصميم كامل وفيه أدوات ذكاء اصطناعي جوه.",
+     "url": "https://www.canva.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "figma",
+     "name": "Figma",
+     "desc": "أشهر أداة لتصميم الواجهات والعمل الجماعي.",
+     "url": "https://www.figma.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "framer",
+     "name": "Framer",
+     "desc": "ابني موقع وانشره بالذكاء الاصطناعي.",
+     "url": "https://www.framer.com",
+     "badge": "500 رصيد AI في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "uizard",
+     "name": "Uizard",
+     "desc": "حوّل فكرتك لتصميم تطبيق أو موقع بسرعة.",
+     "url": "https://uizard.io",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "relume",
+     "name": "Relume",
+     "desc": "بيطلعلك هيكل موقع كامل في دقايق.",
+     "url": "https://www.relume.ai",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "stitch",
+     "name": "Stitch",
+     "desc": "صمّم واجهات مواقع وتطبيقات من وصف نصي، من Google Labs.",
+     "url": "https://stitch.google.com",
+     "badge": "مجاني",
+     "kind": "g"
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "title": "عروض وجداول",
+   "subtitle": "بوربوينت وإكسل بالذكاء الاصطناعي",
+   "tools": [
+    {
+     "id": "gamma",
+     "name": "Gamma",
+     "desc": "اعمل عرض تقديمي أو صفحة من فكرة مكتوبة.",
+     "url": "https://gamma.app",
+     "badge": "400 رصيد عند التسجيل",
+     "kind": "c"
+    },
+    {
+     "id": "slidesai",
+     "name": "SlidesAI",
+     "desc": "حوّل نص أو ملاحظات لعرض تقديمي.",
+     "url": "https://www.slidesai.io",
+     "badge": "200 رصيد في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "juliusai",
+     "name": "Julius AI",
+     "desc": "حلل ملفات إكسل وبيانات واعمل عروض وتقارير.",
+     "url": "https://julius.ai",
+     "badge": "رصيد يومي مجاني",
+     "kind": "c"
+    },
+    {
+     "id": "rows",
+     "name": "Rows",
+     "desc": "جداول زي إكسل مع ذكاء اصطناعي لتحليل البيانات.",
+     "url": "https://rows.com",
+     "badge": "خطة مجانية دايمة",
+     "kind": "y"
+    },
+    {
+     "id": "sheetai",
+     "name": "SheetAI",
+     "desc": "إضافة لجوجل شيتس تكتب فيها فورمولات وتحليل. محتاجة مفتاح API.",
+     "url": "https://www.sheetai.app",
+     "badge": "مجاني بمفتاحك الخاص",
+     "kind": "y"
+    },
+    {
+     "id": "napkinai",
+     "name": "Napkin AI",
+     "desc": "حوّل نصك لرسومات وشرائح توضيحية.",
+     "url": "https://www.napkin.ai",
+     "badge": "500 رصيد في الأسبوع",
+     "kind": "c"
+    }
+   ]
+  },
+  {
+   "id": "coding",
+   "title": "برمجة",
+   "subtitle": "مساعدين للكود وبناء المواقع والتطبيقات",
+   "tools": [
+    {
+     "id": "githubcopilot",
+     "name": "GitHub Copilot",
+     "desc": "اقتراحات كود جوه المحرر.",
+     "url": "https://github.com/features/copilot",
+     "badge": "2000 اقتراح في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "cursor",
+     "name": "Cursor",
+     "desc": "محرر كود بالذكاء الاصطناعي.",
+     "url": "https://cursor.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "windsurf",
+     "name": "Windsurf",
+     "desc": "محرر كود فيه مساعد ذكي.",
+     "url": "https://windsurf.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "googleaistudio",
+     "name": "Google AI Studio",
+     "desc": "جرّب موديلات جوجل وابني تطبيق من وصف.",
+     "url": "https://aistudio.google.com",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "boltnew",
+     "name": "Bolt.new",
+     "desc": "ابني موقع أو تطبيق من وصف مكتوب.",
+     "url": "https://bolt.new",
+     "badge": "مليون رمز في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "v0",
+     "name": "v0",
+     "desc": "اعمل واجهات مواقع من وصف.",
+     "url": "https://v0.app",
+     "badge": "7 رسائل في اليوم",
+     "kind": "c"
+    },
+    {
+     "id": "lovable",
+     "name": "Lovable",
+     "desc": "ابني تطبيق ويب بالكلام من غير كود.",
+     "url": "https://lovable.dev",
+     "badge": "رصيد يومي مجاني",
+     "kind": "c"
+    },
+    {
+     "id": "antigravity",
+     "name": "Google Antigravity",
+     "desc": "بيئة برمجة بالوكلاء من جوجل، مجانية في فترة المعاينة وحدودها بتتجدد كل 5 ساعات.",
+     "url": "https://antigravity.google",
+     "badge": "مجاني",
+     "kind": "g"
+    },
+    {
+     "id": "jules",
+     "name": "Jules",
+     "desc": "وكيل برمجة من جوجل بيشتغل على مهام GitHub في الخلفية.",
+     "url": "https://jules.google",
+     "badge": "15 مهمة في اليوم",
+     "kind": "c"
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "title": "دراسة",
+   "subtitle": "مذاكرة وشرح وتلخيص",
+   "tools": [
+    {
+     "id": "notebooklm",
+     "name": "NotebookLM",
+     "desc": "ارفع ملازمك واسأل عنها ولخّصها.",
+     "url": "https://notebooklm.google",
+     "badge": "مجاني بحساب جيميل",
+     "kind": "y"
+    },
+    {
+     "id": "chatpdf",
+     "name": "ChatPDF",
+     "desc": "اسأل أي ملف PDF واطلع بإجابات.",
+     "url": "https://www.chatpdf.com",
+     "badge": "مجاني للتجربة بدون حساب",
+     "kind": "y"
+    },
+    {
+     "id": "elicit",
+     "name": "Elicit",
+     "desc": "ابحث في ملايين الأبحاث العلمية ولخّصها.",
+     "url": "https://elicit.com",
+     "badge": "بحث وتلخيص مجاني",
+     "kind": "y"
+    },
+    {
+     "id": "duolingo",
+     "name": "Duolingo",
+     "desc": "تعلّم لغات بدروس قصيرة.",
+     "url": "https://www.duolingo.com",
+     "badge": "خطة مجانية",
+     "kind": "y"
+    },
+    {
+     "id": "photomath",
+     "name": "Photomath",
+     "desc": "صوّر مسألة رياضة واطلع بالخطوات.",
+     "url": "https://photomath.com",
+     "badge": "مجاني، والشرح المتقدم مدفوع",
+     "kind": "y"
+    },
+    {
+     "id": "quizlet",
+     "name": "Quizlet",
+     "desc": "كروت مذاكرة واختبارات سريعة.",
+     "url": "https://quizlet.com",
+     "badge": "حساب مجاني بحدود",
+     "kind": "y"
+    },
+    {
+     "id": "wolframalpha",
+     "name": "Wolfram Alpha",
+     "desc": "حل مسائل رياضة وعلوم وحسابات.",
+     "url": "https://www.wolframalpha.com",
+     "badge": "مجاني، وخطوات الحل مدفوعة",
+     "kind": "y"
+    },
+    {
+     "id": "khanacademy",
+     "name": "Khan Academy",
+     "desc": "دروس وتمارين في مواد كتير.",
+     "url": "https://www.khanacademy.org",
+     "badge": "مجاني دايمًا",
+     "kind": "g"
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "بحث وترجمة",
+   "subtitle": "إجابات ومصادر وترجمة بالذكاء الاصطناعي",
+   "tools": [
+    {
+     "id": "perplexity",
+     "name": "Perplexity",
+     "desc": "محرك بحث بيجاوب ويذكر المصادر.",
+     "url": "https://www.perplexity.ai",
+     "badge": "استخدام يومي محدود",
+     "kind": "y"
+    },
+    {
+     "id": "consensus",
+     "name": "Consensus",
+     "desc": "اسأل واطلع بإجابات من أبحاث علمية.",
+     "url": "https://consensus.app",
+     "badge": "10 رسائل متقدمة في الشهر",
+     "kind": "c"
+    },
+    {
+     "id": "deepl",
+     "name": "DeepL",
+     "desc": "ترجمة دقيقة بين لغات كتير.",
+     "url": "https://www.deepl.com/translator",
+     "badge": "خطة مجانية بحدود",
+     "kind": "y"
+    }
+   ]
+  },
+  {
+   "id": "paid",
+   "title": "أدوات مدفوعة",
+   "subtitle": "دي مش مجانية. الموقع أساسه المجاني، وده قسم للي عايز أكتر.",
+   "tools": [
+    {
+     "id": "chatgptplus",
+     "name": "ChatGPT Plus",
+     "desc": "استخدام أكتر وموديلات أقوى من النسخة المجانية.",
+     "url": "https://chatgpt.com/pricing",
+     "badge": "من 20$ في الشهر",
+     "kind": "p"
+    },
+    {
+     "id": "claudepro",
+     "name": "Claude Pro",
+     "desc": "استخدام أكتر بكتير من المجاني، وفيه Claude Code.",
+     "url": "https://claude.com/pricing",
+     "badge": "20$ في الشهر (17$ بالاشتراك السنوي)",
+     "kind": "p"
+    },
+    {
+     "id": "googleaipro",
+     "name": "Google AI Pro",
+     "desc": "وصول أكبر لـ Gemini مع 5 تيرا مساحة تخزين.",
+     "url": "https://one.google.com/about/google-ai-plans/",
+     "badge": "19.99$ في الشهر",
+     "kind": "p"
+    },
+    {
+     "id": "midjourney",
+     "name": "Midjourney",
+     "desc": "من أشهر أدوات الصور الفنية بجودة عالية.",
+     "url": "https://www.midjourney.com/pricing",
+     "badge": "من 10$ في الشهر (8$ سنويًا)",
+     "kind": "p"
+    },
+    {
+     "id": "elevenlabsstarter",
+     "name": "ElevenLabs Starter",
+     "desc": "أصوات واقعية مع رخصة تجارية واستنساخ صوت.",
+     "url": "https://elevenlabs.io/pricing",
+     "badge": "6$ في الشهر",
+     "kind": "p"
+    },
+    {
+     "id": "githubcopilotpro",
+     "name": "GitHub Copilot Pro",
+     "desc": "إكمال كود بلا حدود ومساعد برمجة.",
+     "url": "https://github.com/features/copilot/plans",
+     "badge": "10$ في الشهر",
+     "kind": "p"
+    },
+    {
+     "id": "grammarlypro",
+     "name": "Grammarly Pro",
+     "desc": "تدقيق وتحسين كتابتك بالإنجليزي.",
+     "url": "https://www.grammarly.com/pro",
+     "badge": "30$ في الشهر",
+     "kind": "p"
+    },
+    {
+     "id": "perplexitypro",
+     "name": "Perplexity Pro",
+     "desc": "بحث أعمق وموديلات أكتر.",
+     "url": "https://www.perplexity.ai/pro",
+     "badge": "17$ في الشهر (سنويًا)",
+     "kind": "p"
+    },
+    {
+     "id": "consensuspro",
+     "name": "Consensus Pro",
+     "desc": "رسائل متقدمة بلا حدود في الأبحاث.",
+     "url": "https://consensus.app",
+     "badge": "20$ في الشهر (12$ سنويًا)",
+     "kind": "p"
+    },
+    {
+     "id": "sunopro",
+     "name": "Suno Pro",
+     "desc": "أغاني بموديلات أقوى وحدود أكبر.",
+     "url": "https://suno.com/pricing",
+     "badge": "10$ في الشهر (8$ سنويًا)",
+     "kind": "p"
+    },
+    {
+     "id": "descripthobbyist",
+     "name": "Descript Hobbyist",
+     "desc": "مونتاج فيديو وصوت بالنص مع مساعد ذكي.",
+     "url": "https://www.descript.com/pricing",
+     "badge": "16$ في الشهر (سنويًا)",
+     "kind": "p"
+    },
+    {
+     "id": "heygencreator",
+     "name": "HeyGen Creator",
+     "desc": "فيديوهات بمقدّمين افتراضيين لحد 30 دقيقة بدون علامة مائية.",
+     "url": "https://www.heygen.com/pricing",
+     "badge": "29$ في الشهر (24$ سنويًا)",
+     "kind": "p"
+    },
+    {
+     "id": "jasperpro",
+     "name": "Jasper Pro",
+     "desc": "كتابة تسويقية بصوت علامتك.",
+     "url": "https://www.jasper.ai/pricing",
+     "badge": "69$ لكل مستخدم في الشهر",
+     "kind": "p"
+    },
+    {
+     "id": "runwaystandard",
+     "name": "Runway Standard",
+     "desc": "625 رصيد شهريًا لتوليد الفيديو والصور.",
+     "url": "https://runway.com/pricing",
+     "badge": "15$ في الشهر (12$ سنويًا)",
+     "kind": "p"
+    },
+    {
+     "id": "sudowrite",
+     "name": "Sudowrite",
+     "desc": "مساعد كتابة قصص وروايات. تجربة 7 أيام.",
+     "url": "https://sudowrite.com/pricing",
+     "badge": "10$ في الشهر",
+     "kind": "p"
+    },
+    {
+     "id": "looka",
+     "name": "Looka",
+     "desc": "صمّم لوجو ببلاش، وتدفع بس لما تنزّله.",
+     "url": "https://looka.com/pricing",
+     "badge": "الدفع عند التحميل",
+     "kind": "p"
+    },
+    {
+     "id": "lumadreammachine",
+     "name": "Luma Dream Machine",
+     "desc": "فيديوهات سينمائية قصيرة من نص أو صورة.",
+     "url": "https://lumalabs.ai/pricing",
+     "badge": "من 30$ في الشهر (25$ سنويًا)",
+     "kind": "p"
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "tag": "فيديو",
+   "title": "أفضل أدوات الذكاء الاصطناعي لصناعة الفيديو مجانًا",
+   "url": "https://aicompass-ar.github.io/art-video-tools"
+  },
+  {
+   "tag": "صور",
+   "title": "أفضل الأدوات المجانية لتوليد الصور بالذكاء الاصطناعي",
+   "url": "https://aicompass-ar.github.io/art-images"
+  },
+  {
+   "tag": "فيديو",
+   "title": "كيف تصنع مقطع فيديو بالذكاء الاصطناعي من هاتفك مجانًا",
+   "url": "https://aicompass-ar.github.io/art-video"
+  },
+  {
+   "tag": "كتابة",
+   "title": "أفضل الأدوات المجانية للكتابة بالذكاء الاصطناعي",
+   "url": "https://aicompass-ar.github.io/art-writing"
+  },
+  {
+   "tag": "Images",
+   "title": "Best Free AI Tools for Generating Images",
+   "url": "https://aicompass-ar.github.io/art-images-en"
+  },
+  {
+   "tag": "Video",
+   "title": "How to Make an AI Video from Your Phone for Free",
+   "url": "https://aicompass-ar.github.io/art-video-en"
+  },
+  {
+   "tag": "Writing",
+   "title": "Best Free AI Tools for Writing",
+   "url": "https://aicompass-ar.github.io/art-writing-en"
+  }
+ ]
+}
