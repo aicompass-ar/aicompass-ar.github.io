@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aicompass.port0.org/sitemap.xml
+Sitemap: https://aicompass-ar.github.io/sitemap.xml

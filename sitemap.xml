@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://aicompass.port0.org/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
-<url><loc>https://aicompass.port0.org/articles</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
-<url><loc>https://aicompass.port0.org/articles-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
-<url><loc>https://aicompass.port0.org/art-images</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
-<url><loc>https://aicompass.port0.org/art-video</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
-<url><loc>https://aicompass.port0.org/art-writing</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
-<url><loc>https://aicompass.port0.org/art-images-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
-<url><loc>https://aicompass.port0.org/art-video-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
-<url><loc>https://aicompass.port0.org/art-writing-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
-<url><loc>https://aicompass.port0.org/art-video-tools</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+<url><loc>https://aicompass-ar.github.io/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+<url><loc>https://aicompass-ar.github.io/articles</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+<url><loc>https://aicompass-ar.github.io/articles-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+<url><loc>https://aicompass-ar.github.io/art-images</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+<url><loc>https://aicompass-ar.github.io/art-video</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+<url><loc>https://aicompass-ar.github.io/art-writing</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+<url><loc>https://aicompass-ar.github.io/art-images-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+<url><loc>https://aicompass-ar.github.io/art-video-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+<url><loc>https://aicompass-ar.github.io/art-writing-en</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+<url><loc>https://aicompass-ar.github.io/art-video-tools</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
 </urlset>
