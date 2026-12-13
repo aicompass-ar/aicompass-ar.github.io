@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "site": "https://aicompass-ar.github.io/",
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "sections": [
   {
    "id": "images",
@@ -858,6 +858,16 @@
   }
  ],
  "articles": [
+  {
+   "tag": "ترميم صور",
+   "title": "ترميم الصور القديمة ورفع جودتها بالذكاء الاصطناعي مجانًا",
+   "url": "https://aicompass-ar.github.io/art-photo-restore"
+  },
+  {
+   "tag": "تلخيص فيديو",
+   "title": "تلخيص فيديو يوتيوب بالذكاء الاصطناعي مجانًا: أربع طرق تعمل من غير اشتراك",
+   "url": "https://aicompass-ar.github.io/art-youtube-summary"
+  },
   {
    "tag": "فيديو",
    "title": "أفضل أدوات الذكاء الاصطناعي لصناعة الفيديو مجانًا",
