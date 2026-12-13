@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "3.1",
+  "versionCode": 6,
+  "versionName": "3.2",
   "url": "https://aicompass-ar.github.io/app/aicompass.apk",
   "page": "https://aicompass-ar.github.io/app/",
-  "size": 346998,
-  "sha256": "392d5dc1d93f46567ff389d2e7d14b330517d6667852ac5b52bb4be0537a024f",
-  "notes": "أيقونة جديدة بحروف Ai، ومعاها كل الجديد في 3.0."
+  "size": 351241,
+  "sha256": "c1f00e7dc5701d57c2719eed024a81d20aff58bd0685b7a830dfe414a1d78f04",
+  "notes": "زرار ☰ في الهيدر بيفتح قائمة الأقسام بالأعداد."
 }
