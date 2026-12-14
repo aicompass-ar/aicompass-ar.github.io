@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "3.6",
+  "versionCode": 11,
+  "versionName": "3.7",
   "url": "https://aicompass-ar.github.io/app/aicompass.apk",
   "page": "https://aicompass-ar.github.io/app/",
   "size": 359433,
-  "sha256": "a12bc2904f946a2d52dc65b75fa5f83d26f92b145002e6c0ed9e3c819055e00b",
-  "notes": "اتجاه السحب بقى للعربي، والتطبيق بقى محترم شريط الحالة وشريط الجيستشر."
+  "sha256": "353dd7fc733a3110487ffd6f258c32344f8248fa78480bb6d2b752737f4bd05d",
+  "notes": "أيقونات شريط الحالة بتبدل مع المود: غامقة في الفاتح وفاتحة في الغامق."
 }
