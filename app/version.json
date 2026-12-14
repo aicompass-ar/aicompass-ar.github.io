@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "3.2",
+  "versionCode": 7,
+  "versionName": "3.3",
   "url": "https://aicompass-ar.github.io/app/aicompass.apk",
   "page": "https://aicompass-ar.github.io/app/",
   "size": 351241,
-  "sha256": "c1f00e7dc5701d57c2719eed024a81d20aff58bd0685b7a830dfe414a1d78f04",
-  "notes": "زرار ☰ في الهيدر بيفتح قائمة الأقسام بالأعداد."
+  "sha256": "adf2cda815038f9818ca15910f4cb4bdae8a0986c63c31b9f4c60b71ed904c60",
+  "notes": "السحب بين الشاشات اتظبط: خطوة واحدة في كل اتجاه، والرجوع مضمون."
 }
