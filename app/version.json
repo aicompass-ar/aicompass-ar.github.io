@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "3.5",
+  "versionCode": 10,
+  "versionName": "3.6",
   "url": "https://aicompass-ar.github.io/app/aicompass.apk",
   "page": "https://aicompass-ar.github.io/app/",
-  "size": 355337,
-  "sha256": "3a2d7e1a66497b7ebea97b95944ea2675e0e30581134744d53e5dd909f70a1c3",
-  "notes": "مود نهار/ليل بزرار جنب الإعدادات، والاسم في نص الهيدر."
+  "size": 359433,
+  "sha256": "a12bc2904f946a2d52dc65b75fa5f83d26f92b145002e6c0ed9e3c819055e00b",
+  "notes": "اتجاه السحب بقى للعربي، والتطبيق بقى محترم شريط الحالة وشريط الجيستشر."
 }
