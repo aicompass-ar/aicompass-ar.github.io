@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "3.7",
+  "versionCode": 12,
+  "versionName": "3.8",
   "url": "https://aicompass-ar.github.io/app/aicompass.apk",
   "page": "https://aicompass-ar.github.io/app/",
   "size": 359433,
-  "sha256": "353dd7fc733a3110487ffd6f258c32344f8248fa78480bb6d2b752737f4bd05d",
-  "notes": "أيقونات شريط الحالة بتبدل مع المود: غامقة في الفاتح وفاتحة في الغامق."
+  "sha256": "0fd05a4a06ad892367242a9b3cc5e79679dc635d7260b6bf5de39791903fed1b",
+  "notes": "السحب على شريط الأقسام بقى بيحرّك الشريط نفسه، مش بيغيّر الصفحة."
 }
