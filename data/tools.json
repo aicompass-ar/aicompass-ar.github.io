@@ -859,6 +859,21 @@
  ],
  "articles": [
   {
+   "tag": "صوت",
+   "title": "تحويل النص إلى صوت عربي مجانًا: ثلاث أدوات وحدودها الحقيقية",
+   "url": "https://aicompass-ar.github.io/art-arabic-tts"
+  },
+  {
+   "tag": "برمجة",
+   "title": "بناء موقع بالذكاء الاصطناعي مجانًا: خمس أدوات وما تحصل عليه في كل واحدة",
+   "url": "https://aicompass-ar.github.io/art-build-website"
+  },
+  {
+   "tag": "دراسة",
+   "title": "تلخيص الكتب وملفات PDF بالذكاء الاصطناعي مجانًا: أربع طرق",
+   "url": "https://aicompass-ar.github.io/art-pdf-summary"
+  },
+  {
    "tag": "ترميم صور",
    "title": "ترميم الصور القديمة ورفع جودتها بالذكاء الاصطناعي مجانًا",
    "url": "https://aicompass-ar.github.io/art-photo-restore"
