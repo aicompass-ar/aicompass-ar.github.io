@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "3.4",
+  "versionCode": 9,
+  "versionName": "3.5",
   "url": "https://aicompass-ar.github.io/app/aicompass.apk",
   "page": "https://aicompass-ar.github.io/app/",
-  "size": 351241,
-  "sha256": "50fd205293c7323490c495f95e896fdd3d35d2cbb0cc5614d0932a006cebd79e",
-  "notes": "السحب بين الشاشات بقى بيتقرا من على مستوى الشاشة، ومعاه سطر اختبار في الإعدادات."
+  "size": 355337,
+  "sha256": "3a2d7e1a66497b7ebea97b95944ea2675e0e30581134744d53e5dd909f70a1c3",
+  "notes": "مود نهار/ليل بزرار جنب الإعدادات، والاسم في نص الهيدر."
 }
