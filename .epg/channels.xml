@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="ipko.tv" site_id="24-tv" lang="tr" xmltv_id="24TV.tr@SD">24 TV</channel>
+  <channel site="ipko.tv" site_id="a-news" lang="en" xmltv_id="ANews.tr@SD">A News</channel>
+  <channel site="ipko.tv" site_id="rtk-3" lang="sq" xmltv_id="RTK3.xk@SD">RTK 3</channel>
+  <channel site="ipko.tv" site_id="tv-arta" lang="sq" xmltv_id="TVArta.xk@SD">TV Arta</channel>
+  <channel site="ontvtonight.com" site_id="ca#69029988/bbc-earth" lang="en" xmltv_id="BBCEarth.uk@Canada">BBC Earth</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FRANCE_24" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="gatotv.com" site_id="24_horas_chile" lang="es" xmltv_id="24Horas.cl@SD">Canal 24 Horas (Chile)</channel>
+  <channel site="gatotv.com" site_id="24_horas_tve" lang="es" xmltv_id="24Horas.es@SD">Canal 24 Horas (TVE)</channel>
+  <channel site="gatotv.com" site_id="agrotendencia_tv" lang="es" xmltv_id="AgrotendenciaTV.cr@SD">Canal Agrotendencia TV</channel>
+  <channel site="gatotv.com" site_id="wapa_tv" lang="es" xmltv_id="WAPATV41.pr@HD">Canal WAPA-TV</channel>
+  <channel site="tv.post.lu" site_id="978b0170-8096-11e9-b5ca-f345a2ed0fbe" lang="lb" xmltv_id="eldoTV.lu@SD">Eldo TV</channel>
+  <channel site="tv.post.lu" site_id="be922070-8099-11e9-b5ca-f345a2ed0fbe" lang="fr" xmltv_id="France24.fr@French">France 24 (FR)</channel>
+  <channel site="tv.post.lu" site_id="ce2f0390-8099-11e9-b5ca-f345a2ed0fbe" lang="en" xmltv_id="France24.fr@English">France 24 (EN)</channel>
+  <channel site="mewatch.sg" site_id="97072" lang="en" xmltv_id="CNA.sg@SD">CNA</channel>
+  <channel site="tvi.iol.pt" site_id="cnn" lang="pt" xmltv_id="CNNPortugal.pt@SD">CNN Portugal</channel>
+  <channel site="mytvsuper.com" site_id="CF24" lang="zh" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="mytvsuper.com" site_id="CF24" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="chada.ma" site_id="1" lang="fr" xmltv_id="ChadaTV.ma@SD">Chada TV</channel>
+  <channel site="visionplus.id" site_id="00000000000000000027" lang="id" xmltv_id="BandungTV.id@SD">Bandung TV</channel>
+  <channel site="visionplus.id" site_id="00000000000000000102" lang="id" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="visionplus.id" site_id="00000000000000000152" lang="id" xmltv_id="CNA.sg@SD">Channel News Asia</channel>
+  <channel site="visionplus.id" site_id="00000000000000000147" lang="id" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="visionplus.id" site_id="00000000000000000076" lang="id" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="visionplus.id" site_id="00000000000000000027" lang="en" xmltv_id="BandungTV.id@SD">Bandung TV</channel>
+  <channel site="visionplus.id" site_id="00000000000000000102" lang="en" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="visionplus.id" site_id="00000000000000000152" lang="en" xmltv_id="CNA.sg@SD">Channel News Asia</channel>
+  <channel site="visionplus.id" site_id="00000000000000000147" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="visionplus.id" site_id="00000000000000000076" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="programacion.tcc.com.uy" site_id="194" lang="es" xmltv_id="Canal4.uy@SD">Canal 4 HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="270" lang="es" xmltv_id="France24.fr@Spanish">France 24 HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="474" lang="es" xmltv_id="VTVPlus.uy@SD">VTV Plus HD</channel>
+  <channel site="web.magentatv.de" site_id="5316" lang="de" xmltv_id="France24.fr@French">France 24 francais</channel>
+  <channel site="pickx.be" site_id="UID0149" lang="fr" xmltv_id="France24.fr@FrenchHD">France 24 HD</channel>
+  <channel site="pickx.be" site_id="UID2322" lang="nl" xmltv_id="ATV.be@HD">ATV HD</channel>
+  <channel site="pickx.be" site_id="UID50073" lang="fr" xmltv_id="France24.fr@French">France 24 F</channel>
+  <channel site="pickx.be" site_id="UID50116" lang="nl" xmltv_id="ATV.be@SD">ATV</channel>
+  <channel site="vodafone.pt" site_id="5678" lang="pt" xmltv_id="CNNPortugal.pt@HD">CNN Portugal</channel>
+  <channel site="melita.com" site_id="8de17b4d-1798-402f-927e-cac7e1d38103" lang="en" xmltv_id="BBCEarth.uk@Greece">BBC Earth HD</channel>
+  <channel site="melita.com" site_id="3e7cac2b-4039-4d6d-8be4-6305458a2798" lang="en" xmltv_id="France24.fr@English">France 24 in English</channel>
+  <channel site="melita.com" site_id="bce83c2d-b975-41cc-b863-ff53dc7fab9f" lang="fr" xmltv_id="France24.fr@French">France 24 in French</channel>
+  <channel site="teliatv.ee" site_id="et#111" lang="et" xmltv_id="ETV2.ee@SD">ETV 2</channel>
+  <channel site="teliatv.ee" site_id="et#220" lang="et" xmltv_id="LifeTV.ee@SD">LIFE TV</channel>
+  <channel site="teliatv.ee" site_id="et#1252" lang="et" xmltv_id="ETVPlus.ee@SD">ETV+</channel>
+  <channel site="teliatv.ee" site_id="en#143" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="teliatv.ee" site_id="en#1264" lang="en" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="teliatv.ee" site_id="ru#111" lang="ru" xmltv_id="ETV2.ee@SD">ETV 2</channel>
+  <channel site="teliatv.ee" site_id="ru#143" lang="ru" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="teliatv.ee" site_id="ru#220" lang="ru" xmltv_id="LifeTV.ee@SD">LIFE TV</channel>
+  <channel site="teliatv.ee" site_id="ru#1252" lang="ru" xmltv_id="ETVPlus.ee@SD">ETV+</channel>
+  <channel site="meo.pt" site_id="TVE24HD" lang="pt" xmltv_id="24Horas.es@SD">TVE24</channel>
+  <channel site="meo.pt" site_id="CNNPT" lang="pt" xmltv_id="CNNPortugal.pt@SD">CNN Portugal</channel>
+  <channel site="meo.pt" site_id="FR24F" lang="pt" xmltv_id="France24.fr@French">France 24 (F)</channel>
+  <channel site="meo.pt" site_id="FR24I" lang="en" xmltv_id="France24.fr@English">France 24 (I)</channel>
+  <channel site="tv.trueid.net" site_id="amarintv-hd" lang="th" xmltv_id="AmarinTV.th@SD">อมรินทร์</channel>
+  <channel site="tv.trueid.net" site_id="thaipbs" lang="th" xmltv_id="ThaiPBS.th@SD">ไทยพีบีเอส</channel>
+  <channel site="mon-programme-tv.be" site_id="419/programme-television-france-24" lang="fr" xmltv_id="France24.fr@French">FRANCE 24</channel>
+  <channel site="epg.iptvx.one" site_id="aris24" lang="ru" xmltv_id="Aris24.ru@SD">Арис 24</channel>
+  <channel site="epg.iptvx.one" site_id="armia-tv-ua" lang="ru" xmltv_id="ArmyTV.ua@SD">Армія ТБ</channel>
+  <channel site="epg.iptvx.one" site_id="france-24" lang="ru" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="siba.com.co" site_id="566" lang="es" xmltv_id="ClaroMusicaTV.co@SD">CLARO MúSICA TV</channel>
+  <channel site="skyperfectv.co.jp" site_id="basic_CS055" lang="ja" xmltv_id="ShopChannel.jp@SD">ショップチャンネル</channel>
+  <channel site="telsu.fi" site_id="star" lang="fi" xmltv_id="STARChannel.fi@SD">STAR Channel</channel>
+  <channel site="tvguide.myjcom.jp" site_id="120_140_65406" lang="ja" xmltv_id="ShopChannel.jp@SD">ショップチャンネル</channel>
+  <channel site="tvguide.myjcom.jp" site_id="120_416_65527" lang="ja" xmltv_id="ShopChannel.jp@SD">ショップチャンネル ４Ｋ</channel>
+  <channel site="dens.tv" site_id="61" lang="id" xmltv_id="CNA.sg@SD">CNA</channel>
+  <channel site="dens.tv" site_id="69" lang="id" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="tv.mail.ru" site_id="1204" lang="ru" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="tv.mail.ru" site_id="1420" lang="ru" xmltv_id="France24.fr@French">France 24 Francais</channel>
+  <channel site="content.astro.com.my" site_id="289" lang="en" xmltv_id="France24.fr@English">France24</channel>
+  <channel site="content.astro.com.my" site_id="295" lang="en" xmltv_id="CNA.sg@SD">CNA HD</channel>
+  <channel site="content.astro.com.my" site_id="428" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="content.astro.com.my" site_id="452" lang="en" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="programacion-tv.elpais.com" site_id="8" lang="es" xmltv_id="24Horas.es@SD">Canal 24 h</channel>
+  <channel site="programacion-tv.elpais.com" site_id="608" lang="fr" xmltv_id="France24.fr@Spanish">France 24</channel>
+  <channel site="tv.nu" site_id="bbc-earth" lang="en" xmltv_id="BBCEarth.uk@Nordic">BBC Earth</channel>
+  <channel site="tv.nu" site_id="france-24-english-hd" lang="en" xmltv_id="France24.fr@EnglishHD">France 24 English HD</channel>
+  <channel site="gigatv.3bbtv.co.th" site_id="3" lang="th" xmltv_id="ThaiPBS.th@SD">ThaiPBS</channel>
+  <channel site="gigatv.3bbtv.co.th" site_id="34" lang="th" xmltv_id="AmarinTV.th@SD">AmarinTV HD</channel>
+  <channel site="i.mjh.nz" site_id="Roku/all#41a03e0853d45c06bdfdedc5d26b78d8" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
+  <channel site="i.mjh.nz" site_id="Roku/all#b5d43356a7fc515f996493fcd52a84c6" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
+  <channel site="i.mjh.nz" site_id="Roku/all#c7254defc71c54e170206329d0d55c43" lang="en" xmltv_id="BBCDrama.uk">BBC Drama</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/dk#65b915b1dc10a40008d53797" lang="da" xmltv_id="PlutoTVBudTerence.se@DK">Pluto TV Bud &amp;amp;amp; Terence</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/dk#650999b86a841400083bd1ab" lang="da" xmltv_id="PlutoTVAlienInvasion.se@DK">Pluto TV Alien Invasion</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/de#60e4519e6873180007d3cddb" lang="de" xmltv_id="BBCTravel.us@Germany">BBC Travel</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#656535fc2c46f30008870fae" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/es#60dafb9a0df1ba000758d37b" lang="es" xmltv_id="BBCDrama.uk@Spain">BBC Series</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/fr#60d35a74c63c3c0008df6a90" lang="fr" xmltv_id="BBCDrama.uk@France">BBC Series</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/no#65b916ec3af63d00084c5841" lang="no" xmltv_id="PlutoTVBudTerence.se@NO">Pluto TV Bud &amp;amp;amp; Terence</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/br#666c9c60a7efd40008f552f0" lang="pt" xmltv_id="BMCNews.br@SD">BM&amp;amp;amp;C News</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/se#65b917720d9ab4000833f323" lang="sv" xmltv_id="PlutoTVBudTerence.se@SE">Pluto TV Bud &amp;amp;amp; Terence</channel>
+  <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBC6000108Z" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
+  <channel site="i.mjh.nz" site_id="Foxtel/epg#FSN" lang="en" xmltv_id="FoxSportsNews.au@SD">FOX SPORTS NEWS</channel>
+  <channel site="i.mjh.nz" site_id="Foxtel/epg#SRA" lang="en" xmltv_id="SkyRacing1.au@SD">Sky Racing 1</channel>
+  <channel site="i.mjh.nz" site_id="SkyGo/epg#sky.74" lang="en" xmltv_id="BBCEarth.uk@NewZealand">BBC Earth</channel>
+  <channel site="i.mjh.nz" site_id="Flash/epg#channel-news-asia" lang="en" xmltv_id="CNA.sg@SD">CNA</channel>
+  <channel site="i.mjh.nz" site_id="Flash/epg#fox-sports-news" lang="en" xmltv_id="FoxSportsNews.au@SD">Fox Sports News</channel>
+  <channel site="i.mjh.nz" site_id="Flash/epg#france24" lang="en" xmltv_id="France24.fr@English">France24</channel>
+  <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au@Adelaide">ABC NEWS</channel>
+  <channel site="i.mjh.nz" site_id="au/Brisbane/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au@Brisbane">ABC NEWS</channel>
+  <channel site="i.mjh.nz" site_id="au/Hobart/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au@Hobart">ABC NEWS</channel>
+  <channel site="i.mjh.nz" site_id="au/Melbourne/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au@Melbourne">ABC NEWS</channel>
+  <channel site="i.mjh.nz" site_id="au/Perth/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au@Perth">ABC NEWS</channel>
+  <channel site="i.mjh.nz" site_id="au/Sydney/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au@Sydney">ABC NEWS</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6414a73254c537d12d8073d7" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
+  <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-630905af0417b7074a4ad95e" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-630905af0417b7074a4ad95e" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
+  <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-65622eddb7d737841f30a4fd" lang="en" xmltv_id="BBCTravel.us@Germany">BBC Travel</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-65622eddb7d737841f30a4fd" lang="en" xmltv_id="BBCTravel.us@Germany">BBC Travel</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-678fe7959407a53556d3e8eb" lang="en" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-678fe7959407a53556d3e8eb" lang="en" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/gb#64305451fc3be5947773c339-678fe7959407a53556d3e8eb" lang="en" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/nz#5e20b730f2f8d5003d739db7-678fe7959407a53556d3e8eb" lang="en" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-678fe7959407a53556d3e8eb" lang="en" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-62ee6eae271f393d2d9f7096" lang="en" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-62ee6eae271f393d2d9f7096" lang="en" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="i.mjh.nz" site_id="Plex/gb#64305451fc3be5947773c339-62ee6eae271f393d2d9f7096" lang="en" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="i.mjh.nz" site_id="Plex/nz#5e20b730f2f8d5003d739db7-62ee6eae271f393d2d9f7096" lang="en" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-62ee6eae271f393d2d9f7096" lang="en" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="i.mjh.nz" site_id="Plex/es#643054b1fc3be59477853717-678fe7959407a53556d3e8eb" lang="es" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-678fe7959407a53556d3e8eb" lang="es" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/es#643054b1fc3be59477853717-62ee6eae271f393d2d9f7096" lang="es" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="i.mjh.nz" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-62ee6eae271f393d2d9f7096" lang="es" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="i.mjh.nz" site_id="Plex/fr#6430aa45fc3be5947780904e-678fe7959407a53556d3e8eb" lang="fr" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="i.mjh.nz" site_id="Plex/fr#6430aa45fc3be5947780904e-62ee6eae271f393d2d9f7096" lang="fr" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="tataplay.com" site_id="774" lang="en" xmltv_id="4TVNews.in@SD">4tv News</channel>
+  <channel site="tataplay.com" site_id="131" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="mncvision.id" site_id="200" lang="en" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="mncvision.id" site_id="461" lang="en" xmltv_id="BBCEarth.uk@AsiaHD">BBC Earth HD</channel>
+  <channel site="mncvision.id" site_id="330" lang="en" xmltv_id="CNA.sg@SD">Channel News Asia</channel>
+  <channel site="mncvision.id" site_id="352" lang="en" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="mncvision.id" site_id="354" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="mncvision.id" site_id="200" lang="id" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="mncvision.id" site_id="461" lang="id" xmltv_id="BBCEarth.uk@AsiaHD">BBC Earth HD</channel>
+  <channel site="mncvision.id" site_id="330" lang="id" xmltv_id="CNA.sg@SD">Channel News Asia</channel>
+  <channel site="mncvision.id" site_id="352" lang="id" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="mncvision.id" site_id="354" lang="id" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="osn.com" site_id="9910" lang="en" xmltv_id="AlHadath.sa@SD">Al Hadath</channel>
+  <channel site="osn.com" site_id="9013" lang="en" xmltv_id="BahrainTV.bh@SD">Bahrain TV</channel>
+  <channel site="osn.com" site_id="9910" lang="ar" xmltv_id="AlHadath.sa@SD">Al Hadath</channel>
+  <channel site="osn.com" site_id="9013" lang="ar" xmltv_id="BahrainTV.bh@SD">Bahrain TV</channel>
+  <channel site="zap.co.ao" site_id="2132" lang="pt" xmltv_id="France24.fr@French">France 24 Fr</channel>
+  <channel site="zap.co.ao" site_id="2160" lang="pt" xmltv_id="CNNPortugal.pt@SD">CNN Portugal</channel>
+  <channel site="dishtv.in" site_id="159111" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="elcinema.com" site_id="1298" lang="ar" xmltv_id="AmmanTV.jo@SD">عَمان</channel>
+  <channel site="elcinema.com" site_id="1308" lang="ar" xmltv_id="ElWatania1.tn@SD">الوطنية 1</channel>
+  <channel site="elcinema.com" site_id="1349" lang="ar" xmltv_id="AlIraqia.iq@SD">العراقية</channel>
+  <channel site="elcinema.com" site_id="1352" lang="ar" xmltv_id="AlSaudiya.sa@SD">السعودية</channel>
+  <channel site="elcinema.com" site_id="1368" lang="ar" xmltv_id="BahrainTV.bh@SD">البحرين</channel>
+  <channel site="elcinema.com" site_id="1298" lang="en" xmltv_id="AmmanTV.jo@SD">Amman</channel>
+  <channel site="elcinema.com" site_id="1308" lang="en" xmltv_id="ElWatania1.tn@SD">Watania1</channel>
+  <channel site="elcinema.com" site_id="1349" lang="en" xmltv_id="AlIraqia.iq@SD">Iraqia TV</channel>
+  <channel site="elcinema.com" site_id="1352" lang="en" xmltv_id="AlSaudiya.sa@SD">Saudiya TV</channel>
+  <channel site="elcinema.com" site_id="1368" lang="en" xmltv_id="BahrainTV.bh@SD">Bahrain TV</channel>
+  <channel site="nzxmltv.com" site_id="sky/guide#74" lang="en" xmltv_id="BBCEarth.uk@NewZealand">BBC Earth</channel>
+  <channel site="directv.com.uy" site_id="708#24HR" lang="es" xmltv_id="24Horas.cl@SD">24 Horas</channel>
+  <channel site="directv.com.uy" site_id="782#NHK" lang="es" xmltv_id="NHKWorldPremium.jp@SD">NHK World TV</channel>
+  <channel site="nowplayer.now.com" site_id="220" lang="en" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="nowplayer.now.com" site_id="322" lang="en" xmltv_id="CNA.sg@SD">Channel NewsAsia</channel>
+  <channel site="nowplayer.now.com" site_id="327" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="nowplayer.now.com" site_id="715" lang="en" xmltv_id="France24.fr@French">France 24 (French)</channel>
+  <channel site="nowplayer.now.com" site_id="711" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="nowplayer.now.com" site_id="220" lang="zh" xmltv_id="BBCEarth.uk@Asia">BBC Earth</channel>
+  <channel site="nowplayer.now.com" site_id="322" lang="zh" xmltv_id="CNA.sg@SD">Channel NewsAsia</channel>
+  <channel site="nowplayer.now.com" site_id="327" lang="zh" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="nowplayer.now.com" site_id="715" lang="zh" xmltv_id="France24.fr@French">France 24 (French)</channel>
+  <channel site="nowplayer.now.com" site_id="711" lang="zh" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="tvplus.com.tr" site_id="32" lang="tr" xmltv_id="24TV.tr@SD">24</channel>
+  <channel site="tvplus.com.tr" site_id="101" lang="tr" xmltv_id="ANews.tr@SD">A NEWS</channel>
+  <channel site="tvplus.com.tr" site_id="96" lang="tr" xmltv_id="BloombergHT.tr@SD">BLOOMBERG HT</channel>
+  <channel site="tvplus.com.tr" site_id="161" lang="tr" xmltv_id="France24.fr@Arabic">FRANCE 24 ARABIC</channel>
+  <channel site="tvplus.com.tr" site_id="16" lang="tr" xmltv_id="France24.fr@English">FRANCE 24 ENGLISH</channel>
+  <channel site="nostv.pt" site_id="172" lang="pt" xmltv_id="24Horas.es@SD">TVE 24h</channel>
+  <channel site="nostv.pt" site_id="557" lang="pt" xmltv_id="CNNPortugal.pt@SD">CNN Portugal</channel>
+  <channel site="nostv.pt" site_id="109" lang="en" xmltv_id="France24.fr@English">France 24 (I)</channel>
+  <channel site="nostv.pt" site_id="132" lang="fr" xmltv_id="France24.fr@French">France 24 (F)</channel>
+  <channel site="orangetv.orange.es" site_id="12051" lang="es" xmltv_id="24Horas.es@SD">24 horas</channel>
+  <channel site="musor.tv" site_id="7TV" lang="hu" xmltv_id="7TV.hu@SD">7.TV</channel>
+  <channel site="musor.tv" site_id="APOSTOL_TV" lang="hu" xmltv_id="ApostolTV.hu@SD">Apostol TV</channel>
+  <channel site="musor.tv" site_id="BBC_EARTH" lang="hu" xmltv_id="BBCEarth.uk@Romania">BBC Earth (HD)</channel>
+  <channel site="musor.tv" site_id="PANNON_TV" lang="hu" xmltv_id="PannonTV.rs@SD">Pannon TV (Vajdaság)</channel>
+  <channel site="watch.whaletvplus.com" site_id="925715003465143077" lang="en" xmltv_id="France24.fr@English">France 24 (EN)</channel>
+  <channel site="watch.whaletvplus.com" site_id="361587808315900572" lang="es" xmltv_id="France24.fr@Spanish">France 24 (ES)</channel>
+  <channel site="watch.whaletvplus.com" site_id="358377324066446721" lang="fr" xmltv_id="France24.fr@French">France 24 (FR)</channel>
+  <channel site="m.tv.sms.cz" site_id="Canal+24+Horas" lang="es" xmltv_id="24Horas.es@SD">Canal 24 Horas</channel>
+  <channel site="m.tv.sms.cz" site_id="CETV" lang="cs" xmltv_id="TVCentral.sk@SD">CETV</channel>
+  <channel site="m.tv.sms.cz" site_id="CNN+Prima+News" lang="cs" xmltv_id="CNNPrimaNews.cz@SD">CNN Prima News</channel>
+  <channel site="m.tv.sms.cz" site_id="France24" lang="fr" xmltv_id="France24.fr@French">France24</channel>
+  <channel site="m.tv.sms.cz" site_id="France24+EN" lang="en" xmltv_id="France24.fr@English">France24 EN</channel>
+  <channel site="m.tv.sms.cz" site_id="HaHa+TV" lang="cs" xmltv_id="HAHATV.sk@SD">HaHa TV</channel>
+  <channel site="m.tv.sms.cz" site_id="Retro+Music" lang="cs" xmltv_id="RetroMusicTV.cz@SD">Retro Music</channel>
+  <channel site="m.tv.sms.cz" site_id="Superyacht" lang="cs" xmltv_id="SuperyachtTV.mc@SD">Superyacht</channel>
+  <channel site="m.tv.sms.cz" site_id="Turbo+TV" lang="cs" xmltv_id="TurboTV.sk@SD">Turbo TV</channel>
+  <channel site="xumo.tv" site_id="150#99951231" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
+  <channel site="xumo.tv" site_id="150#99951497" lang="en" xmltv_id="BBCDrama.uk">BBC Drama</channel>
+  <channel site="xumo.tv" site_id="200#99951177" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
+  <channel site="programtv.onet.pl" site_id="bbc-earth-274" lang="pl" xmltv_id="BBCEarth.uk@Poland">BBC Earth</channel>
+  <channel site="programtv.onet.pl" site_id="france-24-491" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="programtv.onet.pl" site_id="france-24-en-70" lang="en" xmltv_id="France24.fr@English">France 24 - EN</channel>
+  <channel site="cgates.lt" site_id="delfi-tv-hd" lang="lt" xmltv_id="DelfiTV.lt@SD">Delfi TV</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="1722" lang="en" xmltv_id="France24.fr@EnglishHD">France 24 English HD</channel>
+  <channel site="sky.co.nz" site_id="74" lang="en" xmltv_id="BBCEarth.uk@NewZealand">BBC Earth</channel>
+  <channel site="magticom.ge" site_id="87" lang="ka" xmltv_id="PalitraNews.ge@SD">Palitra News</channel>
+  <channel site="magticom.ge" site_id="161" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="magticom.ge" site_id="167" lang="ka" xmltv_id="2TV.ge@SD">პირველი არხი/ტელესკოლა</channel>
+  <channel site="magticom.ge" site_id="197" lang="ka" xmltv_id="RioniTV.ge@SD">რიონი</channel>
+  <channel site="ruv.is" site_id="ruv" lang="is" xmltv_id="RUV.is@SD">RÚV</channel>
+  <channel site="ruv.is" site_id="ruv2" lang="is" xmltv_id="RUV2.is@SD">RÚV 2</channel>
+  <channel site="pluto.tv" site_id="666c9c60a7efd40008f552f0" lang="pt" xmltv_id="BMCNews.br@SD">BM&amp;amp;C News</channel>
+  <channel site="pluto.tv" site_id="60e4519e6873180007d3cddb" lang="de" xmltv_id="BBCTravel.us@Germany">BBC Travel</channel>
+  <channel site="pluto.tv" site_id="650999b86a841400083bd1ab" lang="da" xmltv_id="PlutoTVAlienInvasion.se@DK">Pluto TV Alien Invasion</channel>
+  <channel site="pluto.tv" site_id="65b915b1dc10a40008d53797" lang="da" xmltv_id="PlutoTVBudTerence.se@DK">Pluto TV Bud &amp;amp; Terence</channel>
+  <channel site="pluto.tv" site_id="65b917720d9ab4000833f323" lang="sv" xmltv_id="PlutoTVBudTerence.se@SE">Pluto TV Bud &amp;amp; Terence</channel>
+  <channel site="pluto.tv" site_id="656535fc2c46f30008870fae" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
+  <channel site="pluto.tv" site_id="65b916ec3af63d00084c5841" lang="da" xmltv_id="PlutoTVBudTerence.se@NO">Pluto TV Bud &amp;amp; Terence</channel>
+  <channel site="teleboy.ch" site_id="147" lang="fr" xmltv_id="France24.fr@French">France 24 fr</channel>
+  <channel site="teleboy.ch" site_id="392" lang="es" xmltv_id="24Horas.es@SD">24H</channel>
+  <channel site="teleboy.ch" site_id="436" lang="en" xmltv_id="France24.fr@English">France 24 en</channel>
+  <channel site="reportv.com.ar" site_id="2280" lang="es" xmltv_id="AgrotendenciaTV.cr@SD">AGROTENDENCIA</channel>
+  <channel site="reportv.com.ar" site_id="4055" lang="es" xmltv_id="BoliviaTV.bo@SD">BOLIVIA TV</channel>
+  <channel site="tvtv.us" site_id="44322" lang="en" xmltv_id="WAPATV41.pr@HD">WAPA America</channel>
+  <channel site="tvtv.us" site_id="70130" lang="en" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="chaines-tv.orange.fr" site_id="90437" lang="fr" xmltv_id="24Horas.es@SD">CANAL 24 HORAS</channel>
+  <channel site="chaines-tv.orange.fr" site_id="90527" lang="fr" xmltv_id="ElBiladTV.dz@SD">EL BILAD TV</channel>
+  <channel site="chaines-tv.orange.fr" site_id="671" lang="fr" xmltv_id="France24.fr@English">FRANCE 24 Anglais</channel>
+  <channel site="chaines-tv.orange.fr" site_id="529" lang="fr" xmltv_id="France24.fr@French">FRANCE 24 Français</channel>
+  <channel site="chaines-tv.orange.fr" site_id="90345" lang="fr" xmltv_id="LeFigaroTVIledeFrance.fr@SD">LE FIGARO TV IDF</channel>
+  <channel site="chaines-tv.orange.fr" site_id="3786" lang="fr" xmltv_id="TVMonaco.mc@SD">TVMONACO</channel>
+  <channel site="chaines-tv.orange.fr" site_id="90403" lang="fr" xmltv_id="ZitataTV.mq@SD">ZITATA TV</channel>
+  <channel site="wavve.com" site_id="E01" lang="ko" xmltv_id="EBS1TV.kr@SD">EBS 1</channel>
+  <channel site="wavve.com" site_id="E05" lang="ko" xmltv_id="EBSKids.kr@SD">EBS 키즈</channel>
+  <channel site="wavve.com" site_id="E07" lang="ko" xmltv_id="EBS2TV.kr@SD">EBS 2</channel>
+  <channel site="mtel.ba" site_id="msat#ch-421-kurir-tv" lang="bs" xmltv_id="KurirTV.rs@SD">Kurir TV</channel>
+  <channel site="mtel.ba" site_id="iptv#ch-419-kurir-tv-hd" lang="bs" xmltv_id="KurirTV.rs@SD">Kurir TV HD</channel>
+  <channel site="mytelly.co.uk" site_id="1760/france-24-english" lang="en" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="mytelly.co.uk" site_id="2139/france-24-english-hd" lang="en" xmltv_id="France24.fr@EnglishHD">France 24 English HD</channel>
+  <channel site="tv.blue.ch" site_id="71" lang="es" xmltv_id="24Horas.es@SD">Canal 24 Horas</channel>
+  <channel site="tv.blue.ch" site_id="183" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="tv.blue.ch" site_id="253" lang="fr" xmltv_id="MaxTV.ch@SD">Max TV</channel>
+  <channel site="tv.blue.ch" site_id="324" lang="sr" xmltv_id="RTRSTV.ba@SD">PTPC</channel>
+  <channel site="tv.blue.ch" site_id="1639" lang="en" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="tv.blue.ch" site_id="1673" lang="en" xmltv_id="ElWatania1.tn@SD">Tunisie Nationale</channel>
+  <channel site="tv.blue.ch" site_id="1879" lang="sq" xmltv_id="TVSyri.xk@SD">Syri TV</channel>
+  <channel site="tv.blue.ch" site_id="1896" lang="sq" xmltv_id="TVArta.xk@SD">Arta News</channel>
+  <channel site="tv.blue.ch" site_id="2077" lang="de" xmltv_id="ImmaculataTV.ch@SD">I-TV</channel>
+  <channel site="tv.blue.ch" site_id="2133" lang="fr" xmltv_id="TVMonaco.mc@SD">TV Monaco</channel>
+  <channel site="telkussa.fi" site_id="123" lang="fi" xmltv_id="STARChannel.fi@SD">Star Channel</channel>
+  <channel site="sky.com" site_id="DE#6906" lang="de" xmltv_id="France24.fr@English">France 24 (in English)</channel>
+  <channel site="sky.com" site_id="DE#6905" lang="de" xmltv_id="France24.fr@French">France 24 (en Français)</channel>
+  <channel site="sky.com" site_id="DE#7005" lang="de" xmltv_id="France24.fr@French">France 24 (en Francais)</channel>
+  <channel site="sky.com" site_id="GB#1121" lang="en" xmltv_id="France24.fr@English">FRANCE 24 HD</channel>
+  <channel site="sky.com" site_id="GB#4054" lang="en" xmltv_id="SkyNews.ie@HD">Sky News HD</channel>
+  <channel site="sky.com" site_id="GB#1406" lang="en" xmltv_id="SkyNews.ie@SD">Sky News</channel>
+  <channel site="sky.com" site_id="IT#5171" lang="it" xmltv_id="AlIraqiaNews.iq@SD">Iraqia News HD</channel>
+  <channel site="sky.com" site_id="IT#5296" lang="it" xmltv_id="France24.fr@EnglishHD">France 24 English HD</channel>
+  <channel site="sky.com" site_id="IT#5119" lang="it" xmltv_id="France24.fr@FrenchHD">France 24 Francais HD</channel>
+  <channel site="sky.com" site_id="IT#5524" lang="it" xmltv_id="Value24TV.it@SD">VALUE 24 TV</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="529" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="starhubtvplus.com" site_id="f4658135-f4b4-4185-be9a-2ff976b54a8f" lang="en" xmltv_id="BBCEarth.uk@AsiaHD">BBC Earth HD</channel>
+  <channel site="starhubtvplus.com" site_id="64864046-76a0-4de0-a65b-53fea57ee6bd" lang="en" xmltv_id="France24.fr@English">France24</channel>
+  <channel site="starhubtvplus.com" site_id="3d125b3f-26ea-4f0c-acb5-774b2f478352" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium HD</channel>
+  <channel site="starhubtvplus.com" site_id="f4658135-f4b4-4185-be9a-2ff976b54a8f" lang="zh" xmltv_id="BBCEarth.uk@AsiaHD">BBC Earth HD</channel>
+  <channel site="starhubtvplus.com" site_id="64864046-76a0-4de0-a65b-53fea57ee6bd" lang="zh" xmltv_id="France24.fr@English">France24</channel>
+  <channel site="starhubtvplus.com" site_id="3d125b3f-26ea-4f0c-acb5-774b2f478352" lang="zh" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium HD</channel>
+  <channel site="tv24.se" site_id="bbc-earth" lang="en" xmltv_id="BBCEarth.uk@Nordic">BBC Earth</channel>
+  <channel site="tv24.se" site_id="canal-24h" lang="es" xmltv_id="24Horas.es@SD">Canal 24H</channel>
+  <channel site="tv24.se" site_id="france-24" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="tv.sfr.fr" site_id="529" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="tv.sfr.fr" site_id="671" lang="fr" xmltv_id="France24.fr@English">France 24 ENG</channel>
+  <channel site="tv.sfr.fr" site_id="713" lang="fr" xmltv_id="24Horas.es@SD">24 Horas</channel>
+  <channel site="tv.sfr.fr" site_id="863" lang="fr" xmltv_id="LeFigaroTVIledeFrance.fr@SD">Figaro TV IDF</channel>
+  <channel site="tv.sfr.fr" site_id="1733" lang="fr" xmltv_id="AlSaudiya.sa@SD">Saudi Channel 1</channel>
+  <channel site="tv.sfr.fr" site_id="2957" lang="fr" xmltv_id="ElBiladTV.dz@SD">El Bilad TV</channel>
+  <channel site="tv.sfr.fr" site_id="3774" lang="fr" xmltv_id="ChadaTV.ma@SD">CHADA TV</channel>
+  <channel site="tv.sfr.fr" site_id="3786" lang="fr" xmltv_id="TVMonaco.mc@SD">TVMonaco</channel>
+  <channel site="tv.sfr.fr" site_id="3799" lang="fr" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="tv.sfr.fr" site_id="4141" lang="fr" xmltv_id="SyriaTV.sy@SD">Syria TV</channel>
+  <channel site="ayn.om" site_id="160/قناة-عمان-الثقافية" lang="ar" xmltv_id="OmanTVCultural.om">قناة عمان الثقافية</channel>
+  <channel site="tv.dir.bg" site_id="1" lang="bg" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="shahid.mbc.net" site_id="1003218" lang="ar" xmltv_id="AlArabiyaBusiness.ae@SD">العربية Business</channel>
+  <channel site="shahid.mbc.net" site_id="49923569816895" lang="ar" xmltv_id="AlArabiyaEnglish.sa@SD">AL Arabiya English</channel>
+  <channel site="shahid.mbc.net" site_id="387288" lang="ar" xmltv_id="AlHadath.sa@SD">الحدث</channel>
+  <channel site="shahid.mbc.net" site_id="946938" lang="ar" xmltv_id="AlSaudiya.sa@SD">السعودية</channel>
+  <channel site="shahid.mbc.net" site_id="1003218" lang="fr" xmltv_id="AlArabiyaBusiness.ae@SD">Al Arabiya Business</channel>
+  <channel site="shahid.mbc.net" site_id="49923569816895" lang="fr" xmltv_id="AlArabiyaEnglish.sa@SD">AL Arabiya English</channel>
+  <channel site="shahid.mbc.net" site_id="387288" lang="fr" xmltv_id="AlHadath.sa@SD">Al Hadath</channel>
+  <channel site="shahid.mbc.net" site_id="946938" lang="fr" xmltv_id="AlSaudiya.sa@SD">AlSaudia</channel>
+  <channel site="shahid.mbc.net" site_id="1003218" lang="en" xmltv_id="AlArabiyaBusiness.ae@SD">Al Arabiya Business</channel>
+  <channel site="shahid.mbc.net" site_id="49923569816895" lang="en" xmltv_id="AlArabiyaEnglish.sa@SD">AL Arabiya English</channel>
+  <channel site="shahid.mbc.net" site_id="387288" lang="en" xmltv_id="AlHadath.sa@SD">Al Hadath</channel>
+  <channel site="shahid.mbc.net" site_id="946938" lang="en" xmltv_id="AlSaudiya.sa@SD">AlSaudia</channel>
+  <channel site="freetv.tv" site_id="3328044" lang="he" xmltv_id="Channel13.il@SD">רשת 13</channel>
+  <channel site="maxtvgo.mk" site_id="54" lang="mk" xmltv_id="NasaTV.mk@SD">Наша ТВ</channel>
+  <channel site="superguidatv.it" site_id="france-24-english-/sky-news/124" lang="en" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="superguidatv.it" site_id="france-24/252" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="playtv.unifi.com.my" site_id="20000016" lang="en" xmltv_id="CNA.sg@SD">CNA</channel>
+  <channel site="playtv.unifi.com.my" site_id="20000092" lang="en" xmltv_id="BBCEarth.uk@Asia">BBC Earth HD</channel>
+  <channel site="playtv.unifi.com.my" site_id="57622577" lang="en" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="dsmart.com.tr" site_id="58d29bb0eefad3db9c60622e" lang="tr" xmltv_id="24TV.tr@SD">24</channel>
+  <channel site="dsmart.com.tr" site_id="58d29bb0eefad3db9c60623e" lang="tr" xmltv_id="BloombergHT.tr@SD">Bloomberg HT</channel>
+  <channel site="dsmart.com.tr" site_id="59638e5fcfef0b43f0fd31b5" lang="tr" xmltv_id="ANews.tr@SD">a News</channel>
+  <channel site="foxtel.com.au" site_id="Fox-Sports-News/FSN" lang="en" xmltv_id="FoxSportsNews.au@SD">Fox Sports News</channel>
+  <channel site="nuevosiglo.com.uy" site_id="CANAL 4 MONTECARLO" lang="es" xmltv_id="Canal4.uy@SD">CANAL 4 MONTECARLO</channel>
+  <channel site="nuevosiglo.com.uy" site_id="VTV PLUS" lang="es" xmltv_id="VTVPlus.uy@SD">VTV PLUS</channel>
+  <channel site="tvcesoir.fr" site_id="705052/france-24" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="plex.tv" site_id="6414a73254c537d12d8073d7" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
+  <channel site="plex.tv" site_id="630905af0417b7074a4ad95e" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
+  <channel site="plex.tv" site_id="65622eddb7d737841f30a4fd" lang="en" xmltv_id="BBCTravel.us@Germany">BBC Travel</channel>
+  <channel site="plex.tv" site_id="678fe7959407a53556d3e8eb" lang="en" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="plex.tv" site_id="62ee6eae271f393d2d9f7096" lang="en" xmltv_id="StingrayTodaysKPop.ca@SD">Today&amp;apos;s K-Pop</channel>
+  <channel site="singtel.com" site_id="6203" lang="en" xmltv_id="BBCEarth.uk@Asia">BBC Earth (HD)</channel>
+  <channel site="singtel.com" site_id="5006" lang="en" xmltv_id="CNA.sg@SD">CNA (HD)</channel>
+  <channel site="singtel.com" site_id="5041" lang="en" xmltv_id="France24.fr@English">France 24 (English)</channel>
+  <channel site="singtel.com" site_id="5040" lang="en" xmltv_id="France24.fr@French">France 24 (French)</channel>
+  <channel site="singtel.com" site_id="5682" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="france.tv" site_id="france-24" lang="fr" xmltv_id="France24.fr">France 24</channel>
+  <channel site="tv2go.t-2.net" site_id="1000158" lang="sl" xmltv_id="France24.fr@French">France 24 French</channel>
+  <channel site="tv2go.t-2.net" site_id="1000159" lang="sl" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="tv2go.t-2.net" site_id="1000185" lang="sl" xmltv_id="RTRSTV.ba@SD">RTRS</channel>
+  <channel site="tv2go.t-2.net" site_id="1000482" lang="sl" xmltv_id="BBCEarth.uk@Romania">BBC Earth</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#5119" lang="fr" xmltv_id="France24.fr@FrenchHD">France 24 Francais HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#7968" lang="en" xmltv_id="France24.fr@EnglishHD">France 24 English HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11712" lang="it" xmltv_id="Value24TV.it@SD">VALUE 24 TV</channel>
+  <channel site="turksatkablo.com.tr" site_id="1206" lang="tr" xmltv_id="BloombergHT.tr@SD">Bloomberg HT</channel>
+  <channel site="turksatkablo.com.tr" site_id="1403" lang="tr" xmltv_id="24TV.tr@SD">24</channel>
+  <channel site="turksatkablo.com.tr" site_id="1913" lang="tr" xmltv_id="ANews.tr@SD">A News</channel>
+  <channel site="turksatkablo.com.tr" site_id="3001" lang="tr" xmltv_id="24TV.tr@SD">24</channel>
+  <channel site="turksatkablo.com.tr" site_id="3407" lang="tr" xmltv_id="BloombergHT.tr@SD">Bloomberg HT</channel>
+  <channel site="nhkworldpremium.com" site_id="#" lang="ja" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="nhkworldpremium.com" site_id="#" lang="en" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="mi.tv" site_id="ar#canal-4-montecarlo" lang="es" xmltv_id="Canal4.uy@SD">Canal 4 Montecarlo</channel>
+  <channel site="mi.tv" site_id="ar#france-24-espanol" lang="es" xmltv_id="France24.fr@Spanish">France 24 en Español</channel>
+  <channel site="mi.tv" site_id="cl#canal-24-hs-espana" lang="es" xmltv_id="24Horas.es@SD">Canal 24hs España</channel>
+  <channel site="mi.tv" site_id="cl#france-24-ingles" lang="es" xmltv_id="France24.fr@English">France 24 (Inglés)</channel>
+  <channel site="mi.tv" site_id="cl#nhk-world-premium" lang="es" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="mi.tv" site_id="cl#tvn-24-h" lang="es" xmltv_id="24Horas.cl@SD">24 Horas</channel>
+  <channel site="webtv.delta.nl" site_id="3021" lang="fr" xmltv_id="France24.fr@French">France24</channel>
+  <channel site="webtv.delta.nl" site_id="3155" lang="nl" xmltv_id="BR6TV.nl@SD">BR6 TV</channel>
+  <channel site="webtv.delta.nl" site_id="3167" lang="nl" xmltv_id="AssenTV.nl@SD">Assen TV</channel>
+  <channel site="webtv.delta.nl" site_id="3170" lang="nl" xmltv_id="FeelGoodTV.nl@SD">Feel Good TV</channel>
+  <channel site="webtv.delta.nl" site_id="10044" lang="nl" xmltv_id="A1TV.nl@SD">A1 TV</channel>
+  <channel site="horizon.tv" site_id="10026" lang="sk" xmltv_id="CNNPrimaNews.cz@SD">CNN Prima News HD</channel>
+  <channel site="horizon.tv" site_id="10098" lang="cs" xmltv_id="RetroMusicTV.cz@SD">Retro Music TV</channel>
+  <channel site="horizon.tv" site_id="10112" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="horizon.tv" site_id="10195" lang="sk" xmltv_id="TurboTV.sk@SD">TurboTV HD</channel>
+  <channel site="freeview.co.uk" site_id="64257#16370" lang="en" xmltv_id="France24.fr@English">FRANCE 24</channel>
+  <channel site="tvhebdo.com" site_id="bbce/BBCE" lang="fr" xmltv_id="BBCEarth.uk@Canada">BBC Earth</channel>
+  <channel site="tvhebdo.com" site_id="fr24/FR24" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="mujtvprogram.cz" site_id="288" lang="cs" xmltv_id="24Horas.es@SD">Canal 24 Horas</channel>
+  <channel site="mujtvprogram.cz" site_id="818" lang="cs" xmltv_id="CNNPrimaNews.cz@SD">CNN Prim NEWS</channel>
+  <channel site="mujtvprogram.cz" site_id="206" lang="cs" xmltv_id="RetroMusicTV.cz@SD">Retro</channel>
+  <channel site="mujtvprogram.cz" site_id="396" lang="en" xmltv_id="France24.fr@English">France 24 (EN)</channel>
+  <channel site="mujtvprogram.cz" site_id="122" lang="fr" xmltv_id="France24.fr@French">France 24 (FR)</channel>
+  <channel site="digiturk.com.tr" site_id="178" lang="tr" xmltv_id="24TV.tr@SD">24 TV</channel>
+  <channel site="digiturk.com.tr" site_id="501" lang="tr" xmltv_id="ANews.tr@SD">A NEWS</channel>
+  <channel site="digiturk.com.tr" site_id="24" lang="tr" xmltv_id="BloombergHT.tr@SD">BLOOMBERG HT</channel>
+  <channel site="canalplus.com" site_id="#311" lang="fr" xmltv_id="France24.fr@English">FRANCE 24 ENG</channel>
+  <channel site="canalplus.com" site_id="#310" lang="fr" xmltv_id="France24.fr@French">FRANCE 24</channel>
+  <channel site="maxstream.tv" site_id="0_xi5ysa4r" lang="id" xmltv_id="CNA.sg@SD">CNA</channel>
+  <channel site="maxstream.tv" site_id="0_gvz1a46f" lang="id" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="movistarplus.es" site_id="24H" lang="es" xmltv_id="24Horas.es@SD">24 Horas</channel>
+  <channel site="movistarplus.es" site_id="FRANCE" lang="es" xmltv_id="France24.fr@French">FRANCE24 (FR)</channel>
+  <channel site="tv.magenta.at" site_id="206969384080" lang="de" xmltv_id="France24.fr@EnglishHD">France 24 HD</channel>
+  <channel site="tv.magenta.at" site_id="206970408219" lang="de" xmltv_id="LandleTV.at@HD">Ländle TV HD</channel>
+  <channel site="neo.io" site_id="bbc-earth" lang="sl" xmltv_id="BBCEarth.uk@Slovenia">BBC Earth</channel>
+  <channel site="neo.io" site_id="nasa-tv" lang="mk" xmltv_id="NasaTV.mk@SD">Наша ТВ</channel>
+  <channel site="neo.io" site_id="rtrs" lang="ba" xmltv_id="RTRSTV.ba@SD">RTRS</channel>
+  <channel site="sjonvarp.is" site_id="RUVI" lang="is" xmltv_id="RUV2.is@SD">RÚV Íþróttir</channel>
+  <channel site="sjonvarp.is" site_id="RUV" lang="is" xmltv_id="RUV.is@SD">RÚV</channel>
+  <channel site="tivu.tv" site_id="136" lang="it" xmltv_id="France24.fr@English">Radio Italia Tv HD</channel>
+  <channel site="tivu.tv" site_id="137" lang="it" xmltv_id="France24.fr@French">TRT World HD</channel>
+  <channel site="cubmu.com" site_id="209" lang="id" xmltv_id="CNA.sg@SD">Channel NewsAsia</channel>
+  <channel site="cubmu.com" site_id="258" lang="id" xmltv_id="France24.fr@English">France 24</channel>
+  <channel site="cubmu.com" site_id="236" lang="id" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="cubmu.com" site_id="251" lang="id" xmltv_id="SuperyachtTV.mc@SD">Superyacht TV</channel>
+  <channel site="programetv.ro" site_id="bbc-earth" lang="ro" xmltv_id="BBCEarth.uk@Romania">BBC Earth</channel>
+  <channel site="programetv.ro" site_id="euronews-romania" lang="ro" xmltv_id="EuronewsRomania.ro@SD">Euronews Romania</channel>
+  <channel site="programetv.ro" site_id="france-24" lang="ro" xmltv_id="France24.fr@French">France 24</channel>
+  <channel site="programetv.ro" site_id="france-24-en" lang="ro" xmltv_id="France24.fr@English">France 24 En</channel>
+  <channel site="programetv.ro" site_id="national-24-plus" lang="ro" xmltv_id="National24Plus.ro@SD">National 24 Plus</channel>
+  <channel site="tvireland.ie" site_id="2139/france-24-english-hd" lang="en" xmltv_id="France24.fr@EnglishHD">France 24 English HD</channel>
+  <channel site="tvpassport.com" site_id="france-24-english/14114" lang="en" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="vidio.com" site_id="6411" lang="id" xmltv_id="CNA.sg@SD">CNA</channel>
+  <channel site="cableplus.com.uy" site_id="2368" lang="es" xmltv_id="VTVPlus.uy@SD">VTV +</channel>
+  <channel site="cableplus.com.uy" site_id="3431" lang="es" xmltv_id="France24.fr@French">FRANCE 24 FRANCES</channel>
+  <channel site="cableplus.com.uy" site_id="4124" lang="es" xmltv_id="France24.fr@Spanish">FRANCE 24 ESPAÑOL</channel>
+  <channel site="tvmusor.hu" site_id="251" lang="hu" xmltv_id="BBCEarth.uk@Romania">BBC Earth</channel>
+  <channel site="sat.tv" site_id="1#38#السعودية" lang="ar" xmltv_id="AlSaudiya.sa@SD">السعودية</channel>
+  <channel site="sat.tv" site_id="1#38#السودان تي في" lang="ar" xmltv_id="SudanTV.sd@SD">السودان تي في</channel>
+  <channel site="sat.tv" site_id="1#38#الميادين" lang="ar" xmltv_id="AlMayadeenTV.lb@SD">الميادين</channel>
+  <channel site="sat.tv" site_id="1#38#عمان تي في" lang="ar" xmltv_id="AmmanTV.jo@SD">عمان تي في</channel>
+  <channel site="sat.tv" site_id="1#33#Aghapy TV" lang="en" xmltv_id="AghapyTV.eg@SD">Aghapy TV</channel>
+  <channel site="sat.tv" site_id="1#33#Al Ghad" lang="en" xmltv_id="AlGhadTV.eg@SD">Al Ghad</channel>
+  <channel site="sat.tv" site_id="1#33#Al Ittihad TV" lang="en" xmltv_id="AlIttihadTV.lb@SD">Al Ittihad TV</channel>
+  <channel site="sat.tv" site_id="1#33#Al Mayadeen TV" lang="en" xmltv_id="AlMayadeenTV.lb@SD">Al Mayadeen TV</channel>
+  <channel site="sat.tv" site_id="1#33#Al Sahat TV" lang="en" xmltv_id="AlSahatTV.ye@SD">Al Sahat TV</channel>
+  <channel site="sat.tv" site_id="1#33#Alistiqama TV" lang="en" xmltv_id="AlistiqamaTV.om@SD">Alistiqama TV</channel>
+  <channel site="sat.tv" site_id="1#33#Chada TV" lang="en" xmltv_id="ChadaTV.ma@SD">Chada TV</channel>
+  <channel site="sat.tv" site_id="1#33#El Hayat TV" lang="en" xmltv_id="ElHayatTV.dz@SD">El Hayat TV</channel>
+  <channel site="sat.tv" site_id="1#33#France 24 Arabic" lang="en" xmltv_id="France24.fr@Arabic">France 24 Arabic</channel>
+  <channel site="sat.tv" site_id="1#33#France 24 English" lang="en" xmltv_id="France24.fr@English">France 24 English</channel>
+  <channel site="sat.tv" site_id="1#33#Halab Today TV" lang="en" xmltv_id="HalabTodayTV.sy@SD">Halab Today TV</channel>
+  <channel site="sat.tv" site_id="1#33#Nour Koddass" lang="en" xmltv_id="NourAlKoddass.lb@SD">Nour Koddass</channel>
+  <channel site="sat.tv" site_id="1#33#Palestine Today" lang="en" xmltv_id="PalestineToday.ps@SD">Palestine Today</channel>
+  <channel site="sat.tv" site_id="1#33#Sat-7 Arabic" lang="en" xmltv_id="Sat7Arabic.cy@SD">Sat-7 Arabic</channel>
+  <channel site="tvprofil.com" site_id="bg/tv-programa#agro-tv-bg" lang="bg" xmltv_id="AgroTV.bg@SD">AGRO TV BG</channel>
+  <channel site="tvprofil.com" site_id="bg/tv-programa#magic-tv-bg" lang="bg" xmltv_id="MagicTV.bg@SD">Magic TV BG</channel>
+  <channel site="tvprofil.com" site_id="hu/tvmusor#apostol-tv" lang="hr" xmltv_id="ApostolTV.hu@SD">Apostol TV</channel>
+  <channel site="tvprofil.com" site_id="ba/tvprogram#bbc-earth" lang="hr" xmltv_id="BBCEarth.uk@Romania">BBC Earth</channel>
+  <channel site="tvprofil.com" site_id="ba/tvprogram#france-24-arabic" lang="hr" xmltv_id="France24.fr@Arabic">France24 Arabic</channel>
+  <channel site="tvprofil.com" site_id="al/programacioni#france24" lang="hr" xmltv_id="France24.fr@English">France24</channel>
+  <channel site="tvprofil.com" site_id="al/programacioni#france-24-franch" lang="hr" xmltv_id="France24.fr@French">France 24 French</channel>
+  <channel site="tvprofil.com" site_id="ba/tvprogram#kurir-tv" lang="hr" xmltv_id="KurirTV.rs@SD">Kurir TV</channel>
+  <channel site="tvprofil.com" site_id="al/programacioni#news-24" lang="sq" xmltv_id="News24.al@SD">News 24</channel>
+  <channel site="dstv.com" site_id="zaf#261" lang="en" xmltv_id="1KZNTV.za@SD">1 KZN</channel>
+  <channel site="dstv.com" site_id="zaf#263" lang="en" xmltv_id="CapeTownTV.za@SD">Cape Town TV</channel>
+  <channel site="programme-tv.net" site_id="france-24-142" lang="fr" xmltv_id="France24.fr@French">France 24</channel>
+</channels>

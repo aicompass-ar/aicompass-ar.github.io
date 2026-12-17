@@ -1,0 +1,69 @@
+name: epg
+
+# Builds the programme guide the Bathth app reads, once a day.
+# Output: live/epg.json, served at https://aicompass-ar.github.io/live/epg.json
+#
+# Two jobs on purpose: the scraper is third-party code (iptv-org/epg and its
+# npm dependencies), so it runs with a read-only token and no ability to push.
+# Only the publish job, which runs no third-party code, holds write access.
+
+on:
+  schedule:
+    - cron: '15 2 * * *'   # 02:15 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch the scraper
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git /tmp/epg
+          cd /tmp/epg
+          npm install --ignore-scripts --no-audit --no-fund
+
+      - name: Grab the guide for our channels
+        run: |
+          cd /tmp/epg
+          npm run grab -- --channels="$GITHUB_WORKSPACE/.epg/channels.xml" --days=2 --output=/tmp/epg.xml || true
+          test -s /tmp/epg.xml || (echo "no guide produced" && exit 1)
+
+      - name: Shrink it to what the app needs
+        run: python3 .epg/epg_build.py /tmp/epg.xml .epg/stations.json epg.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: epg
+          path: epg.json
+          retention-days: 2
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: epg
+          path: .
+
+      - name: Publish
+        run: |
+          git config user.name "bathth-bot"
+          git config user.email "bathth@users.noreply.github.com"
+          git add live/epg.json
+          git diff --staged --quiet || git commit -m "epg: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
