@@ -32,10 +32,13 @@ jobs:
           cd /tmp/epg
           npm install --ignore-scripts --no-audit --no-fund
 
+      - name: Work out which of the app's channels have a guide
+        run: python3 .epg/make_channels.py .epg/stations.json channels.xml
+
       - name: Grab the guide for our channels
         run: |
           cd /tmp/epg
-          npm run grab -- --channels="$GITHUB_WORKSPACE/.epg/channels.xml" --days=2 --output=/tmp/epg.xml || true
+          npm run grab -- --channels="$GITHUB_WORKSPACE/channels.xml" --days=2 --output=/tmp/epg.xml || true
           test -s /tmp/epg.xml || (echo "no guide produced" && exit 1)
 
       - name: Shrink it to what the app needs
