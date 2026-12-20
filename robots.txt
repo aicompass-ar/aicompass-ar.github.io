@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://aicompass-ar.github.io/sitemap.xml
+Sitemap: https://aicompass-ar.github.io/adawati/sitemap.xml
