@@ -1,0 +1,121 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تطبيقات ذكاء اصطناعي مجانية للأندرويد: خمسة تطبيقات وحدود المجاني بالأرقام | AI Compass</title>
+<meta name="description" content="خمسة تطبيقات ذكاء اصطناعي مجانية على أندرويد: Gemini وChatGPT وCopilot وPerplexity وGemini Notebook — وحدود المجاني في كل واحد بالأرقام من صفحاتها الرسمية."><link rel="canonical" href="https://aicompass-ar.github.io/art-android-apps">
+<style>
+:root{--bg:#07090f;--card:#10141f;--line:#1e2536;--tx:#eef1f8;--mu:#9aa3b8;--a:#7c5cff;--b:#22d3ee}
+html{scroll-behavior:smooth;scroll-padding-top:70px}*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font-family:"Noto Kufi Arabic","Noto Sans Arabic",system-ui,sans-serif;line-height:1.8;
+background-image:radial-gradient(600px 300px at 80% -50px,rgba(124,92,255,.25),transparent),radial-gradient(500px 300px at 0% 120px,rgba(34,211,238,.12),transparent)}
+.wrap{max-width:760px;margin:auto;padding:0 18px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:18px;letter-spacing:.3px;direction:ltr}
+.logo b{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.pill{font-size:12px;color:var(--b);border:1px solid rgba(34,211,238,.35);padding:2px 12px;border-radius:99px}
+.hero{padding:34px 0 22px;text-align:center}
+.hero h1{font-size:30px;line-height:1.5;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--mu);margin:10px auto 22px;font-size:15px;max-width:480px}
+.cta{display:inline-block;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;text-decoration:none;font-weight:700;padding:11px 28px;border-radius:14px;box-shadow:0 8px 30px rgba(124,92,255,.35)}
+.stats{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.stats div{flex:1;max-width:150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;font-size:12px;color:var(--mu)}
+.stats b{display:block;color:var(--tx);font-size:19px}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:8px 0 4px}
+.chip{flex:none;display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);color:var(--tx);text-decoration:none;padding:9px 18px;border-radius:99px;font-size:14px}
+section{padding:30px 0 4px}
+.sh h2{font-size:22px} .sh p{color:var(--mu);font-size:14px;margin-bottom:14px}
+.grid{display:grid;gap:12px}
+.card{background:linear-gradient(180deg,#131827,var(--card));border:1px solid var(--line);border-radius:18px;padding:16px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:4px}
+.card h3{font-size:17px;direction:ltr;font-weight:700}
+.badge{font-size:11px;color:#b8ffe0;background:rgba(16,185,129,.14);border:1px solid rgba(16,185,129,.35);padding:1px 10px;border-radius:99px;white-space:nowrap}
+.card p{color:var(--mu);font-size:14px;margin-bottom:12px}
+.btn{display:block;text-align:center;text-decoration:none;color:var(--tx);border:1px solid #2c3550;border-radius:12px;padding:8px;font-size:14px;font-weight:600}
+footer{margin:38px 0 26px;padding-top:18px;border-top:1px solid var(--line);color:var(--mu);font-size:12px;text-align:center}
+
+.chip{transition:.2s}
+.chip.active{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#fff;font-weight:700;box-shadow:0 6px 22px rgba(124,92,255,.4)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(90deg,rgba(124,92,255,.22),rgba(34,211,238,.16));border:1px solid rgba(124,92,255,.55);transition:.2s}
+.btn:hover,.btn:active{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#fff;transform:translateY(-1px);box-shadow:0 6px 20px rgba(124,92,255,.35)}
+.badge.g{color:#b8ffe0;background:rgba(16,185,129,.16);border-color:rgba(16,185,129,.5)}
+.badge.c{color:#a5f3fc;background:rgba(34,211,238,.13);border-color:rgba(34,211,238,.45)}
+.badge.y{color:#fde68a;background:rgba(245,158,11,.13);border-color:rgba(245,158,11,.45)}
+.legend{display:flex;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--mu);margin:12px 0 0}
+.legend i{font-style:normal;padding:0 8px;border-radius:99px;border:1px solid}
+.legend .g{color:#b8ffe0;border-color:rgba(16,185,129,.5)}.legend .c{color:#a5f3fc;border-color:rgba(34,211,238,.45)}.legend .y{color:#fde68a;border-color:rgba(245,158,11,.45)}
+.chips{position:sticky;top:0;z-index:5;background:rgba(7,9,15,.85);backdrop-filter:blur(10px);margin:0 -18px;padding:8px 18px}
+
+.badge.n{color:#cbd2e3;background:rgba(154,163,184,.12);border-color:rgba(154,163,184,.4)}
+.legend .n{color:#cbd2e3;border-color:rgba(154,163,184,.4)}
+.chips{scrollbar-width:none}
+.art{display:block;text-decoration:none;color:var(--tx)}
+.art .tag{font-size:11px;color:var(--b)}
+.art h3{direction:rtl;font-size:16px;margin:4px 0}
+.soon{font-size:11px;color:#fde68a}
+.crumb{font-size:13px;color:var(--mu);padding:8px 0}.crumb a{color:var(--b);text-decoration:none}
+.post h1{font-size:25px;line-height:1.6;margin:8px 0}
+.meta{font-size:12px;color:var(--mu);margin-bottom:16px}
+.post h2{font-size:19px;margin:22px 0 6px}
+.post p{color:#c9d0e2;font-size:15px}
+.cover{height:150px;border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.5),rgba(34,211,238,.35));margin:10px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:16px 0}
+.ph{border:1px dashed #3a4468;border-radius:12px;padding:10px;color:var(--mu);font-size:13px}
+
+header{gap:12px}
+header .logo{margin-inline-end:auto}
+.burger{width:42px;height:42px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;padding:0}
+.burger span{width:18px;height:2px;background:var(--tx);border-radius:2px;transition:.2s}
+.search{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 14px;margin:6px 0 4px;color:var(--mu)}
+.search:focus-within{border-color:var(--a);box-shadow:0 0 0 3px rgba(124,92,255,.25)}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--tx);font:inherit;font-size:15px;padding:13px 0;min-width:0}
+.search input::placeholder{color:var(--mu)}
+.search input::-webkit-search-cancel-button{display:none}
+.search button{background:none;border:0;color:var(--mu);font-size:24px;line-height:1;cursor:pointer}
+.empty{text-align:center;color:var(--mu);padding:30px 0}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.25s;z-index:20}
+.drawer{position:fixed;top:0;bottom:0;right:0;width:78%;max-width:320px;background:#0c1019;border-left:1px solid var(--line);transform:translateX(100%);transition:.28s;z-index:30;padding:16px;overflow-y:auto}
+body.open .ov{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;font-size:18px;margin-bottom:10px}
+.x{background:none;border:0;color:var(--tx);font-size:30px;line-height:1;cursor:pointer}
+.drawer a{display:flex;justify-content:space-between;align-items:center;color:var(--tx);text-decoration:none;padding:13px 14px;border-radius:12px;font-size:16px}
+.drawer a:active,.drawer a:hover{background:linear-gradient(90deg,rgba(124,92,255,.25),rgba(34,211,238,.15))}
+.drawer em{font-style:normal;font-size:12px;color:var(--mu);background:var(--card);border-radius:99px;padding:0 9px}
+body.open{overflow:hidden}
+.chips{top:0}
+
+.topbar{position:sticky;top:0;z-index:15;margin:0 -18px;padding:0 18px 8px;background:#07090f;border-bottom:1px solid rgba(30,37,54,.6)}
+.topbar header{padding:12px 0 6px}
+.topbar .search{margin:4px 0 0}
+.chips{position:static!important;background:none!important;backdrop-filter:none!important;margin:0!important;padding:8px 0 4px!important}
+html{scroll-padding-top:130px!important}
+
+.lang{display:flex;align-items:center;gap:6px;height:42px;padding:0 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--tx);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.lang svg{color:var(--b)}
+header{gap:8px!important}
+html[dir=ltr] .drawer{right:auto;left:0;border-left:0;border-right:1px solid var(--line);transform:translateX(-100%)}
+html[dir=ltr] body.open .drawer{transform:none}
+html[dir=ltr] .art h3{direction:ltr}
+html[dir=ltr] .logo{margin-inline-end:auto}
+
+.badge.p,.legend .p{color:#fbcfe8;background:rgba(236,72,153,.14);border-color:rgba(236,72,153,.5)}
+.legend .p{background:none}
+.chip-p{border-color:rgba(236,72,153,.5)}
+.paidsec{margin-top:44px;padding:20px 14px 14px;border:1px dashed rgba(236,72,153,.45);border-radius:20px;background:linear-gradient(180deg,rgba(236,72,153,.07),transparent 60%)}
+.paidsec .sh h2{color:#f9a8d4}
+.paidc{border-color:rgba(236,72,153,.28)}
+.pnote{font-size:12px;color:var(--mu);margin-top:12px;text-align:center}
+.drawer a.dp{margin-top:6px;border-top:1px solid var(--line);border-radius:0 0 12px 12px;color:#f9a8d4}
+
+.paidsec{padding:18px 10px 12px;overflow:hidden}
+.paidsec .grid{min-width:0}.paidc{min-width:0}
+.paidc .top{flex-wrap:wrap;row-gap:6px}
+.paidc h3{white-space:nowrap}
+.paidc .badge{white-space:normal}
+.logo{display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;gap:2px}
+.logo .ln{font-size:19px;font-weight:800;letter-spacing:.4px}
+.logo .la{font-size:10.5px;font-weight:600;color:#9aa3c7;letter-spacing:0;direction:rtl}
+.logo,.logo .ln,.pill{white-space:nowrap}
+.logo .ln{font-size:18px}
+.pill{font-size:12px;padding-inline:10px}
+header{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center}header .logo{grid-column:2;margin-inline-end:0!important;align-items:center;text-align:center}header .lang{grid-column:3;justify-self:end}.btn2{margin-top:8px;background:none!important;border-color:var(--line)!important;color:var(--mu)!important;font-weight:500}.post .tag{font-size:12px;color:var(--b)}.post h2{margin-top:26px}.post .box h3{font-size:17px;direction:ltr}.post .grid{margin-top:10px}.post a{color:var(--b);text-decoration:none}</style></head><body><div class="wrap"><header><div class="logo"><span class="ln">AI <b>Compass</b></span><span class="la">بوصلة الذكاء</span></div><a class="lang" style="text-decoration:none" href="/articles-en"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="lt">EN</span></a></header><div class="crumb"><a href="/">الرئيسية</a> › <a href="/articles">مقالات</a> › تطبيقات أندرويد</div>
+<article class="post"><span class="tag">تطبيقات</span><h1>تطبيقات ذكاء اصطناعي مجانية للأندرويد: خمسة تطبيقات وحدود المجاني بالأرقام</h1><div class="meta">21 ديسمبر 2026 · مدة القراءة 6 دقائق</div><p>كل التطبيقات الخمسة في هذا المقال تُحمَّل مجانًا من Google Play، ولا تحتاج بطاقة بنكية. لكن كلمة «مجاني» في هذه التطبيقات لا تعني «بلا حدود»: كل واحد له سقف استخدام، والسقف هو الفرق الحقيقي بينها. في هذا المقال خمسة تطبيقات، ومعها ما تحصل عليه فعلًا في الحساب المجاني بالأرقام، وما الذي يوقفه الحد.</p><p>راجعنا صفحات Google الرسمية، وصفحة مساعدة OpenAI، ومركز مساعدة Microsoft، ومركز مساعدة Perplexity، وصفحات التطبيقات على Google Play، يوم 21 ديسمبر 2026. الأرقام منقولة كما هي، والحدود تتغير، فتحقق قبل أن تبني عليها شغلًا مهمًا.</p><h2>قبل أن تحمّل: السؤال هو الحد، لا السعر</h2><p>التطبيق المجاني يمنحك شيئين: نموذجًا قويًا، وسقفًا للاستخدام. النموذج يتغير كل شهور، والسقف هو ما ستشعر به في اليوم الثالث. لذلك اقرأ في كل تطبيق ثلاثة أشياء: كم رسالة أو بحثًا قبل أن تتوقف، وهل الحد يومي أو كل خمس ساعات، وهل تُحفظ محادثاتك وملفاتك أم تُمسح.</p><h2>1) Google Gemini — سقف محسوب بالحِمل لا بعدد الرسائل</h2><p>تطبيق Google Gemini على أندرويد مجاني بحساب جوجل، وله 4.6 نجمة و53.8 مليون مراجعة، وأكثر من مليار تنزيل على Google Play. وطريقة حسابه للحدود مختلفة عن الباقي: جوجل تقول في صفحتها الرسمية إن الحدود «محسوبة على الحِمل» (compute-based)، وتعتمد على تعقيد الطلب والنموذج المستخدم وطول المحادثة، والحد يتجدد كل خمس ساعات حتى تصل إلى سقف أسبوعي.</p><p>وهذا يعني شيئًا مهمًا: لا يوجد رقم ثابت تنشره جوجل تقول «لديك 50 رسالة». الرقم يظهر لك أنت: افتح التطبيق، ثم الإعدادات، ثم «حدود الاستخدام» (Usage Limits)، وستجد حدودك الحالية وموعد تجددها.</p><p>ما تحصل عليه مجانًا: كل المحادثات والبحث والصور في الحد المتاح لك، ثم يتوقف حتى التجديد. وما يستهلك الحد أسرع من غيره: المحادثات الطويلة المتصلة، لأن Gemini يعيد قراءة تاريخ المحادثة كل مرة. نصيحة جوجل نفسها: ابدأ محادثة جديدة عند كل موضوع.</p><div class="box"><div class="top"><h3>Google Gemini</h3><span class="badge g">مجاني بحساب جوجل</span></div><p>المجاني: كل الميزات داخل حد محسوب على الحِمل، يتجدد كل 5 ساعات بسقف أسبوعي. الحدود الحقيقية تظهر في: الإعدادات ← حدود الاستخدام.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.google.android.apps.bard" target="_blank" rel="noopener nofollow">حمّل من Google Play <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>2) ChatGPT — أكثر الأدوات كتابةً، وفيه إعلانات في بعض الدول</h2><p>تطبيق ChatGPT على أندرويد له 4.8 نجمة و71 مليون مراجعة، وأكثر من مليار تنزيل، وصفحته على Google Play مكتوب عليها «يتضمن إعلانات» و«عمليات شراء داخل التطبيق». وهذا ليس تفصيلًا صغيرًا: OpenAI تقول في صفحة الأسئلة الشائعة للحساب المجاني إن الإعلانات «قد تظهر في الخطة المجانية في بعض الدول».</p><p>ما تحصل عليه مجانًا بحسب صفحة OpenAI: نموذج GPT-5.6 Luna، والبحث في الويب، ورفع الصور والملفات وتحليلها، وإنشاء الصور، ومكتبة بمساحة 512 ميجابايت. وما لا تحصل عليه: إنشاء GPTs جديدة غير متاح لأي حساب شخصي، مجاني أو مدفوع.</p><p>وحدود الرسائل في الخطة المجانية تتغير مع الوقت، وOpenAI تنص على ذلك صريحًا: «النموذج الافتراضي والحدود المتاحة قد تتغير». فإن اعتمدت عليه في شغل يومي، جهّز بديلًا ليوم تصل فيه للحد.</p><div class="box"><div class="top"><h3>ChatGPT</h3><span class="badge c">مجاني مع إعلانات في بعض الدول</span></div><p>المجاني: GPT-5.6 Luna، بحث في الويب، رفع ملفات وصور، إنشاء صور، ومكتبة 512 ميجابايت. الحدود تتغير ولا يوجد رقم ثابت معلن.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.openai.chatgpt" target="_blank" rel="noopener nofollow">حمّل من Google Play <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>3) Microsoft Copilot — الأخف على الحد، والأقل وضوحًا في الأرقام</h2><p>تطبيق Microsoft Copilot مجاني على أندرويد، وصفحته على Google Play فيها أكثر من 2.37 مليون مراجعة، ومكتوب عليها أيضًا «يتضمن إعلانات» و«عمليات شراء داخل التطبيق». وتقول Microsoft في صفحة الدعم الرسمية إنك تستطيع «الدردشة مع Copilot وإنشاء الصور ورفع الملفات والمزيد مجانًا، رهنًا بالسعة المتاحة والحدود»، وإنه عند الوصول إلى الحد «تستطيع اختيار الترقية أو العودة لاحقًا».</p><p>هذه صياغة مطاطة، ومعناها العملي: لا يوجد رقم مضمون. لكنها أيضًا أفضل خبر لمن يستخدمه بشكل متقطع: «العودة لاحقًا» تعمل، والحد ينفتح بعد فترة بدل أن يطلب منك الدفع فورًا.</p><p>الفارق الحقيقي بين Copilot وبين Gemini وChatGPT أنه مربوط بـMicrosoft 365: من عنده اشتراك يحصل على نماذج أقوى وحدود أعلى، والباقي يبقى على الطبقة المجانية.</p><div class="box"><div class="top"><h3>Microsoft Copilot</h3><span class="badge c">مجاني بحدود غير معلنة</span></div><p>المجاني: محادثة وإنشاء صور ورفع ملفات، «رهنًا بالسعة المتاحة والحدود». عند الوصول للحد: ترقية أو انتظار.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.microsoft.copilot" target="_blank" rel="noopener nofollow">حمّل من Google Play <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>4) Perplexity — أفضل بحث، وأسوأ شيء فيه هو كلمة «محدود»</h2><p>تطبيق Perplexity له 4.6 نجمة و2.26 مليون مراجعة، وأكثر من 100 مليون تنزيل. وهو الأفضل في البحث بين الخمسة، لأنه يجيب بمصادر لا بفقرة إنشاء. لكن حدوده المجانية موصوفة بكلمات لا بأرقام، وهذا في حد ذاته معلومة تستحق أن تُقال.</p><p>مركز مساعدة Perplexity يقول عن الخطة المجانية (Standard): بحث أساسي «غير محدود عمليًا»، و«كمية محدودة جدًا من عمليات البحث الاحترافي (Pro Search)»، والمنصة تختار النموذج بدلًا منك، ورفع الملفات أساسي ومحدود، و«لا وصول للنماذج المتقدمة ولا لإنشاء الصور ولا للدعم المميز».</p><p>معنى «محدودة جدًا» أنك ستكتشف الرقم عمليًا في يوم استخدام مكثف. فإن كان عملك يعتمد على البحث الاحترافي يوميًا، فهذا التطبيق تحديدًا هو أول واحد ستضطر فيه للترقية.</p><div class="box"><div class="top"><h3>Perplexity</h3><span class="badge y">بحث أساسي غير محدود عمليًا</span></div><p>المجاني: بحث أساسي «غير محدود عمليًا»، و«كمية محدودة جدًا» من البحث الاحترافي، ورفع ملفات أساسي. لا نماذج متقدمة ولا إنشاء صور.</p><a class="btn" href="https://play.google.com/store/apps/details?id=ai.perplexity.app.android" target="_blank" rel="noopener nofollow">حمّل من Google Play <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>5) Gemini Notebook — الوحيد في القائمة بأرقام صريحة</h2><p>تطبيق Gemini Notebook (المعروف قبل ذلك باسم NotebookLM) له 4.7 نجمة و367 ألف مراجعة، وأكثر من 50 مليون تنزيل. وهو الوحيد بين الخمسة الذي تنشر جوجل له جدول حدود واضح بالأرقام.</p><p>في الحساب المجاني بلا خطة ذكاء اصطناعي: <b>100 دفتر</b> لكل مستخدم، و<b>50 مصدرًا</b> داخل الدفتر الواحد (كل المصادر ما عدا الملاحظات)، و<b>500</b> مصدر من نوع الملاحظات في الدفتر. وللمقارنة، خطة AI Plus ترفع الدفاتر إلى 200 والمصادر إلى 100 في الدفتر.</p><p>هذا التطبيق مختلف عن الباقي في وظيفته: ترفع مستنداتك أنت (PDF أو نص أو رابط) وتسأل فيها، فيجيب من داخل ملفاتك لا من الإنترنت. وللطلبة ومن يشتغل على أبحاث، هذا أنفع من أي محادثة عامة، ولهذا فإن حد الخمسين مصدرًا هو الرقم الذي يجب أن تخطط على أساسه.</p><div class="box"><div class="top"><h3>Gemini Notebook</h3><span class="badge g">أرقام صريحة</span></div><p>المجاني: 100 دفتر لكل مستخدم، و50 مصدرًا في الدفتر، و500 ملاحظة. الأرقام من جدول حدود جوجل الرسمي.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind" target="_blank" rel="noopener nofollow">حمّل من Google Play <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>أي واحد تختار</h2><p>لو عايز مساعد عام في كل حاجة: Gemini، لأنه مجاني بالكامل بحساب جوجل، والحد بيتجدد كل خمس ساعات، والتطبيق بيوريك حدودك بنفسك. لو عايز كتابة وصور: ChatGPT، لأنه الأوسع في الملفات والصور، بس توقع إعلانات في بعض الدول. لو بتستخدمه قليلًا ومتقطعًا: Copilot، لأن «ارجع بعدين» فيه مقبولة عمليًا. لو الشغل بحث بمصادر: Perplexity للبحث الأساسي، واعرف من الأول إن البحث الاحترافي محدود جدًا. ولو شغلك على ملفاتك أنت: Gemini Notebook، وهو الوحيد اللي أرقامه معلنة.</p><h2>العربي على أندرويد: اللي أكيد واللي يحتاج تجربة</h2><p>من الخمسة، Gemini هو الوحيد الذي يذكر العربية صريحًا في قائمة اللغات المدعومة في صفحة الدعم الرسمية (أكثر من 70 لغة). وباقي التطبيقات لا تنشر قائمة لغات على صفحاتها التي راجعناها، فلا نستطيع أن نقول إنها تدعم العربية رسميًا أو لا. العملية بسيطة: اكتب سؤالًا بالعربي في كل تطبيق وجرّب الرد قبل أن تعتمد عليه في شغل مهم، ولا تعتمد على «بيفهم عربي» من غير تجربة.</p><p>والنقطة الأضعف في العربي على أندرويد ليست الكتابة بل الصوت: تفريغ التسجيلات العربية لا يزال متفاوتًا بين التطبيقات. وقد كتبنا في هذا بالتفصيل مع أرقام الحدود في <a href="/art-voice-to-text">تحويل الصوت إلى نص بالعربي مجانًا</a>.</p><h2>ثلاثة أشياء تعرفها قبل ما تعتمد على أي تطبيق</h2><p>الأول: الحدود تتغير بدون إشعار. جوجل نفسها تقول إن الحدود «قد تتغير دون إشعار، بما في ذلك بسبب قيود السعة»، وإن المستخدم بلا خطة قد يُحدّ أولًا عند الزحام. الثاني: الإعلانات دخلت الخطة المجانية عند بعض الشركات، وظهورها يعتمد على بلدك. الثالث: الملفات التي ترفعها تُحفظ في حسابك، فراجع إعدادات الخصوصية قبل أن ترفع مستندات فيها بيانات شخصية.</p><p>وإن أردت أدوات مجانية تعمل في المتصفح بدون رفع ملفات، فتصفح <a href="/adawati/">أدواتنا</a>، ولمزيد من المقالات اقرأ <a href="/articles">صفحة المقالات</a>.</p><p class="meta">ملاحظة أخيرة: الأرقام والحدود في هذا المقال صحيحة في 21 ديسمبر 2026، ومنقولة من الصفحات الرسمية المذكورة أعلاه، وهي قابلة للتغيير.</p><h2>مقالات ذات صلة</h2><div class="grid"><a class="card art" href="/art-cv"><span class="tag">وظائف</span><h3>سيرة ذاتية (CV) بالعربي بالذكاء الاصطناعي مجانًا: أربع طرق وحدودها</h3></a><a class="card art" href="/art-voice-to-text"><span class="tag">صوت</span><h3>تحويل الصوت إلى نص بالعربي مجانًا: من واتساب ومن أي تسجيل</h3></a></div></article><footer>الحدود المجانية بتتغير، اتأكد من موقع الأداة.</footer></div></body></html>
