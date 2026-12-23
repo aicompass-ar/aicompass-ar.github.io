@@ -1,0 +1,121 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عروض تقديمية بالذكاء الاصطناعي مجانًا: أربع أدوات وحدود المجاني بالأرقام | AI Compass</title>
+<meta name="description" content="أربع أدوات تعمل عرضًا تقديميًا من نص أو ملف — Gamma وSlidesAI وNapkin وCanva — وما تحصل عليه فعلًا في المجاني بالأرقام من صفحاتها الرسمية."><link rel="canonical" href="https://aicompass-ar.github.io/art-ai-presentations">
+<style>
+:root{--bg:#07090f;--card:#10141f;--line:#1e2536;--tx:#eef1f8;--mu:#9aa3b8;--a:#7c5cff;--b:#22d3ee}
+html{scroll-behavior:smooth;scroll-padding-top:70px}*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font-family:"Noto Kufi Arabic","Noto Sans Arabic",system-ui,sans-serif;line-height:1.8;
+background-image:radial-gradient(600px 300px at 80% -50px,rgba(124,92,255,.25),transparent),radial-gradient(500px 300px at 0% 120px,rgba(34,211,238,.12),transparent)}
+.wrap{max-width:760px;margin:auto;padding:0 18px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:18px;letter-spacing:.3px;direction:ltr}
+.logo b{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.pill{font-size:12px;color:var(--b);border:1px solid rgba(34,211,238,.35);padding:2px 12px;border-radius:99px}
+.hero{padding:34px 0 22px;text-align:center}
+.hero h1{font-size:30px;line-height:1.5;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--mu);margin:10px auto 22px;font-size:15px;max-width:480px}
+.cta{display:inline-block;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;text-decoration:none;font-weight:700;padding:11px 28px;border-radius:14px;box-shadow:0 8px 30px rgba(124,92,255,.35)}
+.stats{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.stats div{flex:1;max-width:150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;font-size:12px;color:var(--mu)}
+.stats b{display:block;color:var(--tx);font-size:19px}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:8px 0 4px}
+.chip{flex:none;display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);color:var(--tx);text-decoration:none;padding:9px 18px;border-radius:99px;font-size:14px}
+section{padding:30px 0 4px}
+.sh h2{font-size:22px} .sh p{color:var(--mu);font-size:14px;margin-bottom:14px}
+.grid{display:grid;gap:12px}
+.card{background:linear-gradient(180deg,#131827,var(--card));border:1px solid var(--line);border-radius:18px;padding:16px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:4px}
+.card h3{font-size:17px;direction:ltr;font-weight:700}
+.badge{font-size:11px;color:#b8ffe0;background:rgba(16,185,129,.14);border:1px solid rgba(16,185,129,.35);padding:1px 10px;border-radius:99px;white-space:nowrap}
+.card p{color:var(--mu);font-size:14px;margin-bottom:12px}
+.btn{display:block;text-align:center;text-decoration:none;color:var(--tx);border:1px solid #2c3550;border-radius:12px;padding:8px;font-size:14px;font-weight:600}
+footer{margin:38px 0 26px;padding-top:18px;border-top:1px solid var(--line);color:var(--mu);font-size:12px;text-align:center}
+
+.chip{transition:.2s}
+.chip.active{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#fff;font-weight:700;box-shadow:0 6px 22px rgba(124,92,255,.4)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(90deg,rgba(124,92,255,.22),rgba(34,211,238,.16));border:1px solid rgba(124,92,255,.55);transition:.2s}
+.btn:hover,.btn:active{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#fff;transform:translateY(-1px);box-shadow:0 6px 20px rgba(124,92,255,.35)}
+.badge.g{color:#b8ffe0;background:rgba(16,185,129,.16);border-color:rgba(16,185,129,.5)}
+.badge.c{color:#a5f3fc;background:rgba(34,211,238,.13);border-color:rgba(34,211,238,.45)}
+.badge.y{color:#fde68a;background:rgba(245,158,11,.13);border-color:rgba(245,158,11,.45)}
+.legend{display:flex;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--mu);margin:12px 0 0}
+.legend i{font-style:normal;padding:0 8px;border-radius:99px;border:1px solid}
+.legend .g{color:#b8ffe0;border-color:rgba(16,185,129,.5)}.legend .c{color:#a5f3fc;border-color:rgba(34,211,238,.45)}.legend .y{color:#fde68a;border-color:rgba(245,158,11,.45)}
+.chips{position:sticky;top:0;z-index:5;background:rgba(7,9,15,.85);backdrop-filter:blur(10px);margin:0 -18px;padding:8px 18px}
+
+.badge.n{color:#cbd2e3;background:rgba(154,163,184,.12);border-color:rgba(154,163,184,.4)}
+.legend .n{color:#cbd2e3;border-color:rgba(154,163,184,.4)}
+.chips{scrollbar-width:none}
+.art{display:block;text-decoration:none;color:var(--tx)}
+.art .tag{font-size:11px;color:var(--b)}
+.art h3{direction:rtl;font-size:16px;margin:4px 0}
+.soon{font-size:11px;color:#fde68a}
+.crumb{font-size:13px;color:var(--mu);padding:8px 0}.crumb a{color:var(--b);text-decoration:none}
+.post h1{font-size:25px;line-height:1.6;margin:8px 0}
+.meta{font-size:12px;color:var(--mu);margin-bottom:16px}
+.post h2{font-size:19px;margin:22px 0 6px}
+.post p{color:#c9d0e2;font-size:15px}
+.cover{height:150px;border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.5),rgba(34,211,238,.35));margin:10px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:16px 0}
+.ph{border:1px dashed #3a4468;border-radius:12px;padding:10px;color:var(--mu);font-size:13px}
+
+header{gap:12px}
+header .logo{margin-inline-end:auto}
+.burger{width:42px;height:42px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;padding:0}
+.burger span{width:18px;height:2px;background:var(--tx);border-radius:2px;transition:.2s}
+.search{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 14px;margin:6px 0 4px;color:var(--mu)}
+.search:focus-within{border-color:var(--a);box-shadow:0 0 0 3px rgba(124,92,255,.25)}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--tx);font:inherit;font-size:15px;padding:13px 0;min-width:0}
+.search input::placeholder{color:var(--mu)}
+.search input::-webkit-search-cancel-button{display:none}
+.search button{background:none;border:0;color:var(--mu);font-size:24px;line-height:1;cursor:pointer}
+.empty{text-align:center;color:var(--mu);padding:30px 0}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.25s;z-index:20}
+.drawer{position:fixed;top:0;bottom:0;right:0;width:78%;max-width:320px;background:#0c1019;border-left:1px solid var(--line);transform:translateX(100%);transition:.28s;z-index:30;padding:16px;overflow-y:auto}
+body.open .ov{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;font-size:18px;margin-bottom:10px}
+.x{background:none;border:0;color:var(--tx);font-size:30px;line-height:1;cursor:pointer}
+.drawer a{display:flex;justify-content:space-between;align-items:center;color:var(--tx);text-decoration:none;padding:13px 14px;border-radius:12px;font-size:16px}
+.drawer a:active,.drawer a:hover{background:linear-gradient(90deg,rgba(124,92,255,.25),rgba(34,211,238,.15))}
+.drawer em{font-style:normal;font-size:12px;color:var(--mu);background:var(--card);border-radius:99px;padding:0 9px}
+body.open{overflow:hidden}
+.chips{top:0}
+
+.topbar{position:sticky;top:0;z-index:15;margin:0 -18px;padding:0 18px 8px;background:#07090f;border-bottom:1px solid rgba(30,37,54,.6)}
+.topbar header{padding:12px 0 6px}
+.topbar .search{margin:4px 0 0}
+.chips{position:static!important;background:none!important;backdrop-filter:none!important;margin:0!important;padding:8px 0 4px!important}
+html{scroll-padding-top:130px!important}
+
+.lang{display:flex;align-items:center;gap:6px;height:42px;padding:0 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--tx);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.lang svg{color:var(--b)}
+header{gap:8px!important}
+html[dir=ltr] .drawer{right:auto;left:0;border-left:0;border-right:1px solid var(--line);transform:translateX(-100%)}
+html[dir=ltr] body.open .drawer{transform:none}
+html[dir=ltr] .art h3{direction:ltr}
+html[dir=ltr] .logo{margin-inline-end:auto}
+
+.badge.p,.legend .p{color:#fbcfe8;background:rgba(236,72,153,.14);border-color:rgba(236,72,153,.5)}
+.legend .p{background:none}
+.chip-p{border-color:rgba(236,72,153,.5)}
+.paidsec{margin-top:44px;padding:20px 14px 14px;border:1px dashed rgba(236,72,153,.45);border-radius:20px;background:linear-gradient(180deg,rgba(236,72,153,.07),transparent 60%)}
+.paidsec .sh h2{color:#f9a8d4}
+.paidc{border-color:rgba(236,72,153,.28)}
+.pnote{font-size:12px;color:var(--mu);margin-top:12px;text-align:center}
+.drawer a.dp{margin-top:6px;border-top:1px solid var(--line);border-radius:0 0 12px 12px;color:#f9a8d4}
+
+.paidsec{padding:18px 10px 12px;overflow:hidden}
+.paidsec .grid{min-width:0}.paidc{min-width:0}
+.paidc .top{flex-wrap:wrap;row-gap:6px}
+.paidc h3{white-space:nowrap}
+.paidc .badge{white-space:normal}
+.logo{display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;gap:2px}
+.logo .ln{font-size:19px;font-weight:800;letter-spacing:.4px}
+.logo .la{font-size:10.5px;font-weight:600;color:#9aa3c7;letter-spacing:0;direction:rtl}
+.logo,.logo .ln,.pill{white-space:nowrap}
+.logo .ln{font-size:18px}
+.pill{font-size:12px;padding-inline:10px}
+header{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center}header .logo{grid-column:2;margin-inline-end:0!important;align-items:center;text-align:center}header .lang{grid-column:3;justify-self:end}.btn2{margin-top:8px;background:none!important;border-color:var(--line)!important;color:var(--mu)!important;font-weight:500}.post .tag{font-size:12px;color:var(--b)}.post h2{margin-top:26px}.post .box h3{font-size:17px;direction:ltr}.post .grid{margin-top:10px}.post a{color:var(--b);text-decoration:none}</style></head><body><div class="wrap"><header><div class="logo"><span class="ln">AI <b>Compass</b></span><span class="la">بوصلة الذكاء</span></div><a class="lang" style="text-decoration:none" href="/articles-en"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="lt">EN</span></a></header><div class="crumb"><a href="/">الرئيسية</a> › <a href="/articles">مقالات</a> › عروض تقديمية</div>
+<article class="post"><span class="tag">عروض تقديمية</span><h1>عروض تقديمية بالذكاء الاصطناعي مجانًا: أربع أدوات وحدود المجاني بالأرقام</h1><div class="meta">23 ديسمبر 2026 · مدة القراءة 6 دقائق</div><p>العرض التقديمي من الأشياء التي تأكل وقتًا أكثر من المحتوى نفسه: تختار قالبًا، توزّع النص، تظبط الصور، ثم تكتشف أن الشريحة الثالثة مزدحمة. الأدوات الأربع في هذا المقال تعمل العرض من فكرة أو من ملف عندك، وكلها لها استخدام مجاني. لكن كلمة «مجاني» هنا لا تعني «بلا سقف»: كل أداة تقيس استخدامك برصيد، والسقف هو الفرق الحقيقي بينها.</p><p>راجعنا صفحات الأسعار الرسمية لكل أداة يوم 23 ديسمبر 2026، والأرقام منقولة كما هي. الحدود والأسعار تتغير، فتحقق قبل أن تبني عليها شغلًا مهمًا.</p><h2>قبل أن تختار: الرصيد ليس عدد شرائح</h2><p>الأدوات الأربع تقيس استخدامك بوحدة اسمها «رصيد» (Credits). الرصيد يُصرف على التوليد والتعديل وإعادة الصياغة، وليس على عدد الشرائح، أي أن 400 رصيد لا تعني 400 شريحة. لذلك اسأل في كل أداة ثلاثة أسئلة: هل الرصيد يُجدَّد شهريًا أو أسبوعيًا أو مرة واحدة عند التسجيل؟ وكم شريحة يمكنك أن تطلبها في المرة الواحدة؟ وهل تصدير ملف PowerPoint متاح في المجاني أم مقفول؟</p><h2>1) Gamma — 400 رصيد عند التسجيل، و10 شرائح في الطلب الواحد</h2><p>صفحة أسعار Gamma تعرض خطة Free بسعر 0 دولار، وتذكر أربعة أشياء تهمّ: 400 رصيد عند التسجيل، وإنشاء حتى 10 شرائح في الطلب الواحد، وتصدير إلى PDF وPPTX وPNG وGoogle Slides، والتسجيل «بدون بطاقة بنكية». والتفصيل المهم أن رصيد المجاني يُمنح مرة واحدة عند التسجيل، أما الرصيد المتجدد شهريًا (1500 رصيد) فهو في خطة Plus المدفوعة.</p><p>الخلاصة العملية: Gamma من أسرع الطرق للوصول إلى ملف PowerPoint قابل للتعديل، لأن تصدير PPTX مفتوح في خطتها المجانية. لكن اعمل حسابك أن رصيدك الأول سينتهي، وبعده إما تنتظر أو تدفع.</p><div class="box"><div class="top"><h3>Gamma</h3><span class="badge badge g">400 رصيد مرة واحدة</span></div><p>المجاني: 400 رصيد عند التسجيل، حتى 10 شرائح في الطلب، وتصدير PDF وPPTX وPNG وGoogle Slides.</p><a class="btn" href="https://gamma.app/pricing" target="_blank" rel="noopener nofollow">افتح الأداة <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>2) SlidesAI — 200 رصيد شهريًا و10 شرائح في المجاني</h2><p>خطة SlidesAI المجانية (Basic) تمنح 200 رصيد شهريًا، وموديلات Lite وBalanced، وحدًا لطول الطلب عند 2500 حرف لكل رسالة، وإنشاء العرض من موضوع أو من ملاحظاتك، وقالب علامة واحد (Brand Kit)، واستعادة العروض المحذوفة لمدة 7 أيام. وفي صفحة الأسئلة الشائعة تنص صراحة على أن الاستخدام المجاني يشمل عروضًا حتى 10 شرائح من موضوع أو ملاحظات.</p><p>وتشتغل الأداة في Google Slides وPowerPoint وChatGPT، وكذلك من المتصفح مباشرة. وهذا يجعلها الخيار الأنسب لمن يبني عرضه أصلًا داخل Google Slides ويريد أن يبقى النص قابلًا للتعديل بعد التوليد.</p><div class="box"><div class="top"><h3>SlidesAI</h3><span class="badge badge g">200 رصيد شهريًا</span></div><p>المجاني: 200 رصيد شهريًا، حتى 10 شرائح من موضوع أو ملاحظات، 2500 حرف لكل رسالة، ويعمل داخل Google Slides وPowerPoint.</p><a class="btn" href="https://www.slidesai.io/pricing" target="_blank" rel="noopener nofollow">افتح الأداة <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>3) Napkin — 500 رصيد أسبوعيًا وتصدير بلا حدود</h2><p>Napkin ليست صانعة عروض كاملة، بل تحوّل نصًا تختاره إلى رسومات ومخططات جاهزة للصق في عرضك. وخطتها المجانية تمنح 500 رصيد أسبوعيًا، والرصيد يُحسب بالكلمة التي تختارها للتوليد (نحو رصيد واحد لكل كلمة)، مع تعديل غير محدود للرسومات، واستيراد ملفات PPT وDOC وPDF وHTML وMarkdown، وتصدير PNG وPDF بلا حدود، وعلامة Napkin على الرسومات.</p><p>هذا يعني أن السقف هنا أسبوعي وليس شهريًا، وهو أفضل لمن يعمل على عروض قليلة لكنها تحتاج رسومًا توضيحية كثيرة. وتذكّر أن إزالة علامة Napkin من الرسومات ليست متاحة في المجاني.</p><div class="box"><div class="top"><h3>Napkin</h3><span class="badge badge g">500 رصيد أسبوعيًا</span></div><p>المجاني: 500 رصيد أسبوعيًا (نحو رصيد لكل كلمة)، تعديل غير محدود، تصدير PNG وPDF بلا حدود، وعلامة Napkin على الرسومات.</p><a class="btn" href="https://www.napkin.ai/pricing" target="_blank" rel="noopener nofollow">افتح الأداة <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>4) Canva — «رصيد محدود» بدون رقم معلن</h2><p>خطة Canva المجانية تذكر أن فيها «رصيدًا محدودًا» من أدوات الذكاء الاصطناعي، وتوضح في الحاشية أن هذا الرصيد مشترك بين عدد من أدوات الذكاء الاصطناعي، وأن الاستهلاك يختلف حسب المهمة، وأن رصيدًا إضافيًا يُشترى. لكن Canva لا تنشر رقمًا للخطة المجانية، وهذا فرق جوهري: لا تستطيع أن تخطط مسبقًا لعدد العروض التي ستنجزها.</p><p>وتبقى Canva مفيدة في المراجعة البصرية والتحرير بعد التوليد من أداة أخرى، لا كأداة التوليد الأساسية، لأن رصيد الذكاء الاصطناعي فيها هو الأقل وضوحًا.</p><div class="box"><div class="top"><h3>Canva</h3><span class="badge badge y">رصيد AI محدود بدون رقم</span></div><p>المجاني: رصيد محدود من أدوات الذكاء الاصطناعي، مشترك بين الأدوات، وبدون رقم معلن. التحرير والتصدير العادي متاحان.</p><a class="btn" href="https://www.canva.com/pricing/" target="_blank" rel="noopener nofollow">افتح الأداة <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><h2>أي واحدة تختار</h2><p>إن كان هدفك ملف PowerPoint سريعًا من فكرة أو من مستند عندك، فابدأ بـGamma: تصدير PPTX مفتوح في خطتها المجانية، وتسمح بـ10 شرائح في الطلب الواحد. وإن كنت تعمل داخل Google Slides وتريد الاحتفاظ بالنص قابلًا للتعديل، فـSlidesAI أنسب، ورصيدها الشهري 200. وإن كان النقص عندك في الرسوم والمخططات لا في النص، فـNapkin أسرع طريق لرسومات جاهزة، برصيد أسبوعي 500. وأخيرًا Canva للمسة البصرية النهائية، مع الانتباه إلى أنها لا تنشر رقمًا لرصيد المجاني.</p><h2>العربي: ما هو مضمون وما يحتاج مراجعة</h2><p>الأدوات الأربع تولّد نصًا عربيًا مقبولًا، لكن المشكلة تظهر في التنسيق لا في اللغة: اتجاه الشريحة، ومحاذاة الجداول، وتقسيم الكلمات في العناوين الطويلة. راجع كل شريحة بعد التوليد على ثلاثة أشياء: اتجاه النص من اليمين لليسار، وعدم انقلاب الأرقام والتواريخ، وسلامة علامات الترقيم. وأي رقم أو اسم أو اقتباس في العرض راجعه بنفسك، لأن الأداة تكتب بثقة حتى حين تخطئ.</p><h2>حدّان قبل أن تعتمد على أي أداة</h2><p>الأول: الحدود تتغير بدون إشعار. كل الصفحات التي راجعناها تنص على أن الأسعار والحدود قابلة للتغيير، فلا تبنِ خطة عمل على رقم قرأته اليوم. الثاني: ملكية المخرجات وعلامة الأداة. بعض الأدوات تضع علامتها على المخرجات في المجاني (Napkin مثلًا)، وإزالتها في الخطط المدفوعة، فراجع ذلك قبل أن تستخدم العرض مع عميل.</p><p>وإن أردت أدوات مجانية تعمل داخل المتصفح بدون رفع ملفاتك، فتصفح <a href="/adawati/">أدواتنا</a>، ولمزيد من المقالات اقرأ <a href="/articles">صفحة المقالات</a>.</p><p class="meta">ملاحظة أخيرة: الأرقام والحدود في هذا المقال صحيحة في 23 ديسمبر 2026، ومنقولة من صفحات الأسعار الرسمية لـGamma وSlidesAI وNapkin وCanva، وهي قابلة للتغيير.</p><h2>مقالات ذات صلة</h2><div class="grid"><a class="card art" href="/art-pdf-summary"><span class="tag">دراسة</span><h3>تلخيص الكتب وملفات PDF بالذكاء الاصطناعي مجانًا: أربع طرق</h3></a><a class="card art" href="/art-android-apps"><span class="tag">تطبيقات</span><h3>تطبيقات ذكاء اصطناعي مجانية للأندرويد: خمسة تطبيقات وحدود المجاني بالأرقام</h3></a></div></article><footer>الحدود المجانية بتتغير، اتأكد من موقع الأداة.</footer></div></body></html>
